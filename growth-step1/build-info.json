@@ -1,0 +1,29 @@
+{
+  "review": "growth-step1",
+  "source_commit": "da1d0991f38a39d75185d167a1debb9823135f31",
+  "pack_bytes": 83722644,
+  "pack_sha256": "1edc9fb8cd6b5991e1f4d723026b300c7b1296a6c6f7ff24a09843d81b926af8",
+  "profile_directory": "Meowgnificent-growth-step1-review",
+  "normal_game_code": true,
+  "qa_scripts_included": false,
+  "files": [
+    "art.pck",
+    "index.144x144.png",
+    "index.180x180.png",
+    "index.512x512.png",
+    "index.apple-touch-icon.png",
+    "index.audio.position.worklet.js",
+    "index.audio.worklet.js",
+    "index.html",
+    "index.icon.png",
+    "index.js",
+    "index.manifest.json",
+    "index.offline.html",
+    "index.pck",
+    "index.png",
+    "index.service.worker.js",
+    "index.wasm",
+    "music.pck",
+    "review.cfg"
+  ]
+}
