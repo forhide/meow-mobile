@@ -1,0 +1,10 @@
+Meowgnificent 음향 제작 묶음 · 2026-12-08
+
+BGM 18곡 + 효과음 120종 + 선택 환경 루프 4종 = 총 142개 제작 요청입니다.
+
+1. ELEVENLABS-PRODUCTION-BRIEF-ko.md: 전체 목록·사용법·믹스 기준·각 영문 프롬프트
+2. ELEVENLABS-ALL-PROMPTS.txt: 한꺼번에 전달할 텍스트
+3. ELEVENLABS-BATCH.jsonl: 자동화용 목록(직접 ElevenLabs API 요청 스키마는 아님)
+4. ELEVENLABS-COVERAGE.json: 현재 게임의 음악·효과음·22개 특수기 대조 기록
+
+P0부터 제작한 뒤 P1, P2 순으로 진행하면 됩니다. 생성된 음원 파일이 아니라 제작 프롬프트 묶음입니다.
