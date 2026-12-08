@@ -1,16 +1,17 @@
 {
-  "review": "growth-stages-1-4",
-  "revision": 3,
+  "review": "growth-stages-1-5",
+  "revision": 4,
   "development_stages": [
     1,
     2,
     3,
-    4
+    4,
+    5
   ],
-  "source_commit": "e5753023b2655a0d18651ab4d7aa13ab8ee49055",
-  "pack_file": "growth-step1-r3.pck",
-  "pack_bytes": 91751524,
-  "pack_sha256": "68b016a23500a8110dbc8a92bd10fd3cdc95190d6f7ba144fda0c3396d0bf4d1",
+  "source_commit": "c032ded8f14402e39b8082f7f0508d3d3a7be87d",
+  "pack_file": "growth-step1-r4.pck",
+  "pack_bytes": 91752644,
+  "pack_sha256": "f461deb8b4e7efacb016c2d5338839df247eb15cc8767a76f5560745804fd848",
   "profile_directory": "Meowgnificent-growth-step1-review",
   "profile_schema": 3,
   "existing_review_save_preserved": true,
@@ -24,5 +25,20 @@
     "1-1",
     "1-2",
     "1-3"
-  ]
+  ],
+  "growth_audit": {
+    "reward_samples": 1408,
+    "campaign_routes": 18,
+    "combat_probes": 5,
+    "human_playtest": false
+  },
+  "report": "growth-report.html",
+  "verification": {
+    "suites": 82,
+    "checks": 6645,
+    "failures": 0,
+    "web_ui_captures": 14,
+    "normal_shell_devices": 2,
+    "script_errors": 0
+  }
 }
