@@ -1,0 +1,9 @@
+{
+  "version": "0.73.0",
+  "main_pack": "game-v0.73.0.pck",
+  "bytes": 91767924,
+  "sha256": "d9a8099576bd790abdf3c73e620c8544f4e0994ba1cb3986eeb81216426c86bf",
+  "pack_bytes_changed": false,
+  "user_directory_changed": false,
+  "removed_editor_sidecars": 19
+}

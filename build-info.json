@@ -1,0 +1,254 @@
+{
+  "version": "0.73.0",
+  "runtime_source_commit": "5feb61e5330c6d7576adb2789a3edd2bf64e5534",
+  "review_source_commit": "e060c79ea11afc5bd6a464cd74b7837f4a52837b",
+  "development_stages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "main_pack": {
+    "version": "0.73.0",
+    "main_pack": "game-v0.73.0.pck",
+    "bytes": 91767924,
+    "sha256": "d9a8099576bd790abdf3c73e620c8544f4e0994ba1cb3986eeb81216426c86bf",
+    "pack_bytes_changed": false,
+    "user_directory_changed": false,
+    "removed_editor_sidecars": 19
+  },
+  "profile_schema": 3,
+  "normal_user_directory_unchanged": true,
+  "review_saves_stay_separate": true,
+  "tests": {
+    "suites": 83,
+    "checks": 6671,
+    "failures": 0,
+    "visual_samples": 80,
+    "opening_keyboard_checks": 10,
+    "real_android_hardware_tested": false,
+    "windows_macos_runtime_tested": false,
+    "linux_headless_boot": true
+  },
+  "runtime_archive_delivery": "Built and payload verified; provided in chat. GitHub upload endpoint returned401; draft has no assets and is not advertised.",
+  "qa_fixtures_shipped": false,
+  "files": [
+    {
+      "file": "art-common.pck",
+      "bytes": 12624056,
+      "sha256": "05c53d009d937edaf378d9564f787ee957b0dea4e71633d204eb0ca1941d849b",
+      "git_blob": "6e01e1d34db35f07d937f12537243d2c91caf9fa"
+    },
+    {
+      "file": "art-garden.pck",
+      "bytes": 21210656,
+      "sha256": "edc09516bac3deecdb1472ffc5502c7c1feea8be556c6fd0861df56322da9b52",
+      "git_blob": "75f328b668374bea7999c30c673c91fa77a432e5"
+    },
+    {
+      "file": "art-harbour.pck",
+      "bytes": 30776544,
+      "sha256": "e9b102a76ea41351031bf8639bccf14ac87e59761642a4865821cc7f47fa9f8b",
+      "git_blob": "16e8f76d290fc0f05f96109befba9790dea6b4dc"
+    },
+    {
+      "file": "art-library.pck",
+      "bytes": 20625912,
+      "sha256": "08a477c2e12386d1dea6d4e03ad580477d81eda824c0bb15524f49b92c9f1a80",
+      "git_blob": "59875ba8c82874cf2be05ea1a9384068eed7f3a4"
+    },
+    {
+      "file": "art-storeroom.pck",
+      "bytes": 3695180,
+      "sha256": "cf13f93a79c2c6eea7249c26c789537f10fc1103490e48b31ca727996222ebb0",
+      "git_blob": "d5845a3e8f201a9c94bb25bc4c88b3e0d7ac29ce"
+    },
+    {
+      "file": "art-tower.pck",
+      "bytes": 4144116,
+      "sha256": "bb5f53b327be430129e16b7177264ed6e232c4c04a291038e3bfc9c8a263cb49",
+      "git_blob": "d240eb5c4a3f77a55c9d706554734187a7fbae14"
+    },
+    {
+      "file": "game-v0.73.0.pck",
+      "bytes": 91767924,
+      "sha256": "d9a8099576bd790abdf3c73e620c8544f4e0994ba1cb3986eeb81216426c86bf",
+      "git_blob": "6af96a27aa6d8d4bcdef993b1585e618bad048b3"
+    },
+    {
+      "file": "index.144x144.png",
+      "bytes": 43491,
+      "sha256": "449ddc182c5b512fb9c38154b39153ef1707a58297adccaa2859fb6de084b4d2",
+      "git_blob": "97c053cd513ec9c4e83d4ffe8f7e8cb355d226d3"
+    },
+    {
+      "file": "index.180x180.png",
+      "bytes": 64911,
+      "sha256": "99a69f308b15e096f044bed21f1c747d6e1b3cc2f6db6e1e904fccfa17f1de99",
+      "git_blob": "08d37a97aba6d4388e53a25b6bbcfa5f88db8f65"
+    },
+    {
+      "file": "index.512x512.png",
+      "bytes": 431313,
+      "sha256": "5c3fb51cb3b248ed16e544fc44bc4de256449402755321c5962ba586497dafe4",
+      "git_blob": "ec086770d39f6682bdbd8bbf4a4237d74b32d2b2"
+    },
+    {
+      "file": "index.apple-touch-icon.png",
+      "bytes": 71269,
+      "sha256": "66319964a9a5f5d6da62ff44a75f0e1b7a859f1cf5fb0416401563af89cf0e4d",
+      "git_blob": "559d606d32bf704c8ad74a723d963f553095b966"
+    },
+    {
+      "file": "index.audio.position.worklet.js",
+      "bytes": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8",
+      "git_blob": "4e512c1e3c99c63cc69b0345b7bb250679e0d313"
+    },
+    {
+      "file": "index.audio.worklet.js",
+      "bytes": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
+      "git_blob": "3b94cab85cb937fa27056d17648cdbb73e44bdbd"
+    },
+    {
+      "file": "index.html",
+      "bytes": 8828,
+      "sha256": "88ce42b59d6fdf66308f871b0a944295ecc343e7b14f8aa0a6a240f5c9c0bec3",
+      "git_blob": "94ab369fec54a8090bf26f61d9d3109da872f6c4"
+    },
+    {
+      "file": "index.icon.png",
+      "bytes": 432600,
+      "sha256": "bae1874b427224e7d4a14370a0b9e9645b525e0863d7f17f3b3c11e7ccf14a93",
+      "git_blob": "f2cc29eff570ea2bc21dc08028402a9a5490996d"
+    },
+    {
+      "file": "index.js",
+      "bytes": 315759,
+      "sha256": "e3f56ee40e6f84371053db06692cfac15e2c8659547b11c6b2dfa1996dabd981",
+      "git_blob": "36ed97fe2c7a732a5bffa80cf378810d7b98d855"
+    },
+    {
+      "file": "index.manifest.json",
+      "bytes": 349,
+      "sha256": "1fe6f221280624d41864feb91194fa3efcf150b2a8f484f3a41a90923ebe632e",
+      "git_blob": "52e315179808ed10ac4c945fe15c0900867deea5"
+    },
+    {
+      "file": "index.offline.html",
+      "bytes": 971,
+      "sha256": "b0a5d443e78f58717adac780bac91c1431bfa3b801c41f4707d507fb5ad2e47f",
+      "git_blob": "ae5298ae46e7e6548abc2d54a1d314c8f8801a5e"
+    },
+    {
+      "file": "index.png",
+      "bytes": 21443,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
+      "git_blob": "766b0b66efb1ac8cb53d9cd6b7fa2ef70c6ec559"
+    },
+    {
+      "file": "index.service.worker.js",
+      "bytes": 5836,
+      "sha256": "ff82e622f0b6b9a445fb0c29909d41f763817b077f73ee8a3ab46e9f3911f3d0",
+      "git_blob": "e043a893e1731ef537382c387e21c458057fee38"
+    },
+    {
+      "file": "index.wasm",
+      "bytes": 37700666,
+      "sha256": "26b61ce95247012ab3dca3ff51e96d1cdbff44ee91a8c20a83e150afca83f1b6",
+      "git_blob": "d58e7ddb9789943ee2ee0ed3a0939c5effb86d82"
+    },
+    {
+      "file": "main-pack.json",
+      "bytes": 261,
+      "sha256": "088a7ac3da389c3f05703cadcb9932cb3ddf2ca782fe962a78b692e7e3ca2e50",
+      "git_blob": "606ad836480d09113c4ac373ee065c213d4e73a3"
+    },
+    {
+      "file": "music/boss.ogg",
+      "bytes": 722509,
+      "sha256": "6a21b0d4e99137e94df14393c0a9f1e03fa1324ee8bf973a8b595d0581810b11",
+      "git_blob": "676d69018b84f144ae0e65002aa1deb316a57f91"
+    },
+    {
+      "file": "music/classroom.ogg",
+      "bytes": 848081,
+      "sha256": "c11775bbc880b2eb338f6808c4b17426e1f09ba4240915fa811b3e584593b992",
+      "git_blob": "cdb38e206bb1a9c5e4699b9d02d11ee20ee4ab3d"
+    },
+    {
+      "file": "music/garden.ogg",
+      "bytes": 908865,
+      "sha256": "d05882df29d42fa4ac683551ae3402c0d0b2d1469274b44e3197655349b78a02",
+      "git_blob": "d924f6b98e21e8aa4e87ae8986af078f096593fa"
+    },
+    {
+      "file": "music/main_menu.ogg",
+      "bytes": 1761691,
+      "sha256": "32d5b25fea2f7bc5d22cd6be14c936fe9dde761c2d92e7f997f495ca0913688a",
+      "git_blob": "5f26b5ded6595ac3a4322d4da611499c5e122805"
+    },
+    {
+      "file": "music/midboss_folio_warden.ogg",
+      "bytes": 2777885,
+      "sha256": "244e6b5d658c7a0ffaa894ab0fa82aa59afe7141d07b50587d38b4327f2e5dac",
+      "git_blob": "ee5d00f6667a06573ba702b25317a322b1fec998"
+    },
+    {
+      "file": "music/prologue.ogg",
+      "bytes": 1601020,
+      "sha256": "4522b53bc59971bf94ad54080af48027d9c86ffa75d3c5a1283f29faa3bf0b9e",
+      "git_blob": "d466fa4f17f25f61f2fb2cef9abde6d00b124382"
+    },
+    {
+      "file": "music/shop.ogg",
+      "bytes": 987598,
+      "sha256": "bb9d656fb07980701d95018eb276bfbb39a182e24b8e2335f878094ed39a5437",
+      "git_blob": "329e298708cfda6876778f11c99520a5f9daeb3c"
+    },
+    {
+      "file": "music/stage_01_detention.ogg",
+      "bytes": 2450513,
+      "sha256": "6c5d2834dfdfc86adf63a9fc94a1c5abce6bdff165851141e017d6a8a23f8ef6",
+      "git_blob": "f7529d8a23ae20ed33ce4b07d61439763dba3e46"
+    },
+    {
+      "file": "music/stage_02_library.ogg",
+      "bytes": 2515069,
+      "sha256": "93b2f6dea6d22f41b199adf239c3a1bc11e621db69562cec064ac1d578c7c3ab",
+      "git_blob": "ccbf070224427396cf9997baab8213526e13fa96"
+    },
+    {
+      "file": "music/stage_03_garden.ogg",
+      "bytes": 4370542,
+      "sha256": "a1fed2ff10f80f6253f6929a686b415b49ae9069b925361ddd9fb0c1909e3bd9",
+      "git_blob": "bb08c6487c2f5f54a993a415da17367e17e75fbc"
+    },
+    {
+      "file": "music/stage_04_pip_shop.ogg",
+      "bytes": 1777690,
+      "sha256": "0e14567002c49bf9cb2df2733dcfa7750c2bc09d1b9c56c9422e4bf1c33be774",
+      "git_blob": "92cec3801fd4939c3ea245cfeb741dc7f468ed15"
+    },
+    {
+      "file": "music/stage_05_failed_wizards.ogg",
+      "bytes": 4395209,
+      "sha256": "ecfd5699e5b02e0f38e519f9fb875012fb4a87ff44e47ad5617bcb16c545305e",
+      "git_blob": "fb8c83ca6cc488c3093ace641e6f4ab1dd27f7f3"
+    },
+    {
+      "file": "music/stage_06_ordered_promenade.ogg",
+      "bytes": 2622882,
+      "sha256": "c473b10d2459cbad6c43c9cd1218af4d39445baaf8a420646eeabce6eeed638e",
+      "git_blob": "359bdb8b94e57ae2baca5b84b9f3d8b118f18bef"
+    },
+    {
+      "file": "streamed-assets.json",
+      "bytes": 3608,
+      "sha256": "028be4c288cee65634aa23c5960e001ac4c23f62cc836ecaed1b47ab9986fa0d",
+      "git_blob": "791f5d8457c03fff97a047d461687374419944c7"
+    }
+  ]
+}

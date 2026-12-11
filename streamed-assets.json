@@ -1,0 +1,111 @@
+{
+  "texture_transcoding": false,
+  "bundles": {
+    "common": {
+      "file": "art-common.pck",
+      "bytes": 12624056,
+      "sha256": "05c53d009d937edaf378d9564f787ee957b0dea4e71633d204eb0ca1941d849b",
+      "payloads": 64
+    },
+    "storeroom": {
+      "file": "art-storeroom.pck",
+      "bytes": 3695180,
+      "sha256": "cf13f93a79c2c6eea7249c26c789537f10fc1103490e48b31ca727996222ebb0",
+      "payloads": 10
+    },
+    "library": {
+      "file": "art-library.pck",
+      "bytes": 20625912,
+      "sha256": "08a477c2e12386d1dea6d4e03ad580477d81eda824c0bb15524f49b92c9f1a80",
+      "payloads": 36
+    },
+    "garden": {
+      "file": "art-garden.pck",
+      "bytes": 21210656,
+      "sha256": "edc09516bac3deecdb1472ffc5502c7c1feea8be556c6fd0861df56322da9b52",
+      "payloads": 30
+    },
+    "harbour": {
+      "file": "art-harbour.pck",
+      "bytes": 30776544,
+      "sha256": "e9b102a76ea41351031bf8639bccf14ac87e59761642a4865821cc7f47fa9f8b",
+      "payloads": 40
+    },
+    "tower": {
+      "file": "art-tower.pck",
+      "bytes": 4144116,
+      "sha256": "bb5f53b327be430129e16b7177264ed6e232c4c04a291038e3bfc9c8a263cb49",
+      "payloads": 20
+    }
+  },
+  "music": {
+    "classroom": {
+      "file": "music/classroom.ogg",
+      "bytes": 848081,
+      "sha256": "c11775bbc880b2eb338f6808c4b17426e1f09ba4240915fa811b3e584593b992"
+    },
+    "shop": {
+      "file": "music/shop.ogg",
+      "bytes": 987598,
+      "sha256": "bb9d656fb07980701d95018eb276bfbb39a182e24b8e2335f878094ed39a5437"
+    },
+    "boss": {
+      "file": "music/boss.ogg",
+      "bytes": 722509,
+      "sha256": "6a21b0d4e99137e94df14393c0a9f1e03fa1324ee8bf973a8b595d0581810b11"
+    },
+    "garden": {
+      "file": "music/garden.ogg",
+      "bytes": 908865,
+      "sha256": "d05882df29d42fa4ac683551ae3402c0d0b2d1469274b44e3197655349b78a02"
+    },
+    "main_menu": {
+      "file": "music/main_menu.ogg",
+      "bytes": 1761691,
+      "sha256": "32d5b25fea2f7bc5d22cd6be14c936fe9dde761c2d92e7f997f495ca0913688a"
+    },
+    "prologue": {
+      "file": "music/prologue.ogg",
+      "bytes": 1601020,
+      "sha256": "4522b53bc59971bf94ad54080af48027d9c86ffa75d3c5a1283f29faa3bf0b9e"
+    },
+    "stage_01_detention": {
+      "file": "music/stage_01_detention.ogg",
+      "bytes": 2450513,
+      "sha256": "6c5d2834dfdfc86adf63a9fc94a1c5abce6bdff165851141e017d6a8a23f8ef6"
+    },
+    "stage_02_library": {
+      "file": "music/stage_02_library.ogg",
+      "bytes": 2515069,
+      "sha256": "93b2f6dea6d22f41b199adf239c3a1bc11e621db69562cec064ac1d578c7c3ab"
+    },
+    "stage_03_garden": {
+      "file": "music/stage_03_garden.ogg",
+      "bytes": 4370542,
+      "sha256": "a1fed2ff10f80f6253f6929a686b415b49ae9069b925361ddd9fb0c1909e3bd9"
+    },
+    "stage_04_pip_shop": {
+      "file": "music/stage_04_pip_shop.ogg",
+      "bytes": 1777690,
+      "sha256": "0e14567002c49bf9cb2df2733dcfa7750c2bc09d1b9c56c9422e4bf1c33be774"
+    },
+    "stage_05_failed_wizards": {
+      "file": "music/stage_05_failed_wizards.ogg",
+      "bytes": 4395209,
+      "sha256": "ecfd5699e5b02e0f38e519f9fb875012fb4a87ff44e47ad5617bcb16c545305e"
+    },
+    "midboss_folio_warden": {
+      "file": "music/midboss_folio_warden.ogg",
+      "bytes": 2777885,
+      "sha256": "244e6b5d658c7a0ffaa894ab0fa82aa59afe7141d07b50587d38b4327f2e5dac"
+    },
+    "stage_06_ordered_promenade": {
+      "file": "music/stage_06_ordered_promenade.ogg",
+      "bytes": 2622882,
+      "sha256": "c473b10d2459cbad6c43c9cd1218af4d39445baaf8a420646eeabce6eeed638e"
+    }
+  },
+  "art_source_bytes": 104620600,
+  "art_bundle_bytes": 93076464,
+  "music_source_bytes": 27739554
+}
