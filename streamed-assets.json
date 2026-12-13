@@ -2,37 +2,37 @@
   "texture_transcoding": false,
   "bundles": {
     "common": {
-      "file": "art-common.pck",
-      "bytes": 12624056,
-      "sha256": "05c53d009d937edaf378d9564f787ee957b0dea4e71633d204eb0ca1941d849b",
-      "payloads": 64
+      "file": "art-v0.74-common.pck",
+      "bytes": 26974060,
+      "sha256": "ef5ab5f544120f67dc86f711efec328a9c38cb450df9dbcb2e513e00d0236f7f",
+      "payloads": 86
     },
     "storeroom": {
-      "file": "art-storeroom.pck",
+      "file": "art-v0.74-storeroom.pck",
       "bytes": 3695180,
       "sha256": "cf13f93a79c2c6eea7249c26c789537f10fc1103490e48b31ca727996222ebb0",
       "payloads": 10
     },
     "library": {
-      "file": "art-library.pck",
+      "file": "art-v0.74-library.pck",
       "bytes": 20625912,
       "sha256": "08a477c2e12386d1dea6d4e03ad580477d81eda824c0bb15524f49b92c9f1a80",
       "payloads": 36
     },
     "garden": {
-      "file": "art-garden.pck",
+      "file": "art-v0.74-garden.pck",
       "bytes": 21210656,
       "sha256": "edc09516bac3deecdb1472ffc5502c7c1feea8be556c6fd0861df56322da9b52",
       "payloads": 30
     },
     "harbour": {
-      "file": "art-harbour.pck",
+      "file": "art-v0.74-harbour.pck",
       "bytes": 30776544,
       "sha256": "e9b102a76ea41351031bf8639bccf14ac87e59761642a4865821cc7f47fa9f8b",
       "payloads": 40
     },
     "tower": {
-      "file": "art-tower.pck",
+      "file": "art-v0.74-tower.pck",
       "bytes": 4144116,
       "sha256": "bb5f53b327be430129e16b7177264ed6e232c4c04a291038e3bfc9c8a263cb49",
       "payloads": 20
@@ -105,7 +105,24 @@
       "sha256": "c473b10d2459cbad6c43c9cd1218af4d39445baaf8a420646eeabce6eeed638e"
     }
   },
-  "art_source_bytes": 104620600,
-  "art_bundle_bytes": 93076464,
+  "startup_maps": {
+    "before_bytes": 79167284,
+    "after_bytes": 70249172,
+    "original_webp_bytes_preserved": true,
+    "raw_maps": [
+      "res://art/maps/substages/1-1.webp",
+      "res://art/maps/substages/1-2.webp",
+      "res://art/maps/substages/1-3.webp"
+    ]
+  },
+  "hd_tiles": {
+    "maps": 12,
+    "files": 1152,
+    "bytes": 36230804,
+    "required_for_play": false,
+    "directory": "hd/v0.74"
+  },
+  "art_source_bytes": 118971372,
+  "art_bundle_bytes": 107426468,
   "music_source_bytes": 27739554
 }

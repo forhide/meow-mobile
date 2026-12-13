@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meowgnificent v0.74.0 · 로딩과 배경 선명도</title><style>
+:root{color-scheme:light;--paper:#fff8e9;--ink:#514036;--leaf:#48664c;--edge:#cfb994}*{box-sizing:border-box}body{margin:0;background:#eee6d6;color:var(--ink);font:17px/1.75 system-ui,sans-serif}main{max-width:1060px;margin:auto;padding:44px 24px 80px}h1{font-size:clamp(30px,5vw,48px);line-height:1.25;margin:12px 0 20px}h2{font-size:25px;margin:36px 0 12px}h3{font-size:20px}.eyebrow{letter-spacing:.1em;font-size:13px;color:var(--leaf)}.intro{font-size:20px;max-width:780px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 34px}.actions a{padding:12px 20px;background:var(--leaf);color:white;border-radius:12px;text-decoration:none;font-weight:650}.actions a.secondary{color:var(--ink);background:var(--paper);border:1px solid var(--edge)}section{background:var(--paper);border:1px solid var(--edge);border-radius:18px;padding:20px 28px;margin:20px 0}section h2{margin-top:0}a{color:#305e64}li+li{margin-top:7px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}figure{margin:0}img{width:100%;display:block;border-radius:10px;border:1px solid var(--edge)}figcaption{font-size:14px;line-height:1.6;margin:8px 0 18px}.small{font-size:14px;color:#6f6357}.table{overflow:auto}table{border-collapse:collapse;width:100%;font-size:16px}th,td{padding:12px;text-align:left;vertical-align:top;border-bottom:1px solid #dfcfb5}code{overflow-wrap:anywhere;font-size:13px}footer{margin-top:40px;font-size:14px}@media(max-width:650px){main{padding:26px 16px 50px}section{padding:20px}.grid{grid-template-columns:1fr}th,td{padding:8px}.intro{font-size:18px}}
+</style><main>
+<div class="eyebrow">MEOWGNIFICENT · 2026.12.13 · v0.74.0</div>
+<h1>시작 대기를 줄이고,<br>확대되는 배경을 선명하게.</h1>
+<p class="intro">처음 세 맵의 원본 그림을 보존하면서 시작 데이터를 줄였습니다. 고밀도 화면에서는 현재 보이는 구역의 고해상도 조각을 추가로 읽습니다. 기존 저장으로 이어서 플레이할 수 있습니다.</p>
+<div class="actions"><a href="../?v=0.74.0">v0.74 본편 플레이</a><a class="secondary" href="startup-hd-v0740-ko.md" download>개발·검수 노트 MD</a></div>
+<section><h2>달라진 수치</h2><div class="table"><table><thead><tr><th>항목</th><th>이전</th><th>이번</th></tr></thead><tbody>
+<tr><td>시작 게임 팩</td><td>91.8 MB</td><td>70.2 MB · 23.4% 감소</td></tr>
+<tr><td>첫 타이틀 표시</td><td>118.6초</td><td>89.0초 · 25% 단축</td></tr>
+<tr><td>시작 터치 뒤 플레이 진입</td><td>2.83초</td><td>1.75초</td></tr>
+<tr><td>12개 연속형 맵</td><td>2048×3072</td><td>4096×6144 상당의 선택 타일</td></tr>
+</tbody></table></div><p class="small">시간은 Linux Chromium의 Android UA·터치·DPR2, 12Mbps/90ms·CPU 2배 제한에서 순서대로 측정한 1회 비교입니다. 관찰용 외부 fixture를 사용하고 서비스 워커를 껐습니다. 플레이 진입은 오프닝 건너뜀 기준입니다. 실제 Android 기기 속도나 FPS를 뜻하지 않습니다.</p></section>
+<section><h2>같은 위치의 배경 비교</h2><p>같은 v0.74 빌드에서 추가 다운로드를 막은 기본 그림과, 고해상도 타일이 도착한 그림입니다. 서랍장 뒤쪽을 같은 카메라·DPR2로 찍어 표면을 잘랐습니다.</p>
+<div class="grid"><figure><a href="v0740-native-cabinet.png"><img src="v0740-native-cabinet.png" alt="추가 타일을 차단한 기본 2K 서랍장 표면"></a><figcaption>기본 2K 그림. 추가 파일이 없어도 첫 세 맵은 진행됩니다.</figcaption></figure><figure><a href="v0740-hd-cabinet.png"><img src="v0740-hd-cabinet.png" alt="고해상도 타일을 읽은 서랍장 표면"></a><figcaption>추가 타일을 읽은 표면. 전경 가림도 같은 조각을 사용합니다.</figcaption></figure></div>
+<p>상점·보스 배경의 중간 캐시도 화면 밀도와 카메라 줌을 반영합니다. 원화·보행 좌표에 맞춘 기존 배치는 유지합니다.</p></section>
+<section><h2>다운로드와 메모리의 절충</h2><ul>
+<li>첫 세 맵은 원본 WebP 바이트를 시작 팩에 포함합니다. 후반 전용 그림은 필요한 팩을 기다립니다.</li>
+<li>고해상도 파일 1,152개, 전체 36.2 MB는 시작 팩에 넣지 않습니다. 보이는 조각을 순서대로 읽으며 실패하면 기본 배경을 계속 보여줍니다.</li>
+<li>고해상도 타일 캐시는 휴대폰 32 MiB, PC 64 MiB로 제한합니다. 이번 휴대폰 모사에서 관찰한 타일 텍스처 최대치는 약27.1 MiB입니다. 전체 앱 RAM 측정값은 아닙니다.</li>
+<li>원본 WebP를 읽은 한 맵은 RGBA와 mipmap을 포함해 약32 MiB입니다. 기존 GPU 압축 경로보다 커지는 절충이 있습니다. 전체 RAM 절감을 주장하지 않습니다.</li>
+</ul><p class="small">후반 장의 기본 그림과 음악에는 네트워크가 필요합니다. 전체 캠페인 오프라인 플레이를 보장하지 않습니다.</p></section>
+<section><h2>확인한 범위</h2><ul>
+<li>전체84개 테스트군·6,723검사·실패0. 네 플랫폼 빌드와 실행 ZIP의 CRC·내보낸 바이트 일치를 확인했습니다.</li>
+<li>최종 Web의 PC·모바일 크기 시각80시점, 고해상도/전경/DPR2·3/다운로드 실패26시점에서 브라우저·스크립트 오류0입니다. 실패 실험은 선택 다운로드에 HTTP503을26회 주입했습니다.</li>
+<li>브라우저 저장소의 v2 프로필을 다시 열어 별빛·연구·원정 횟수를 보존하고 v3 원정 시작을 확인했습니다.</li>
+<li>Linux 실행 파일에 포함된1,152타일의 해시, headless 부팅, macOS 포장·권한·서명을 확인했습니다. Windows/macOS 실제 OS 실행과 실제 Android 하드웨어 검수는 남아 있습니다. 네이티브 공개 다운로드는 아직 제공하지 않습니다.</li>
+</ul></section>
+<section><h2>남은 우선순위</h2><p>이 모사 조건에서도89초의 첫 시작은 긴 편입니다. 시작 데이터의 추가 축소와 실제 Android 기기 확인이 필요합니다.</p><p>정원 입구 왼쪽 기둥 옆에서 발은 길에 있어도 몸 일부가 기둥을 덮는 기존 가림 문제를 확인했습니다. 위치를 기록했으며, 기둥·화단·난간의 앞뒤 가림을 다시 대조할 다음 수정 대상으로 잡았습니다.</p></section>
+<footer>버전0.74.0 · 게임 팩70,249,172바이트<br>SHA256 <code>4ccebc217d041c9edbc97be47433561b957774aaa03c959ffc7a510882442389</code><p><a href="../?v=0.74.0">게임으로 돌아가기</a></p></footer></main></html>

@@ -1,0 +1,42 @@
+{
+  "version": "0.74.0",
+  "application_source_commit": "324edcc5fccdb31b0d825f80096958be39fe5f00",
+  "main_pack": {
+    "version": "0.74.0",
+    "main_pack": "game-v0.74.0.pck",
+    "bytes": 70249172,
+    "sha256": "4ccebc217d041c9edbc97be47433561b957774aaa03c959ffc7a510882442389",
+    "pack_bytes_changed": false,
+    "user_directory_changed": false,
+    "removed_editor_sidecars": 19
+  },
+  "tests": {
+    "suites": 84,
+    "checks": 6723,
+    "failures": 0
+  },
+  "browser": {
+    "visual_samples": 80,
+    "hd_stream_samples": 26,
+    "script_or_browser_errors": 0,
+    "injected_optional_http_503": 26,
+    "max_observed_tile_texture_bytes": 28393760,
+    "mobile_tile_cache_budget_bytes": 33554432,
+    "source_world_geometry_unchanged": true,
+    "actual_android_hardware_tested": false,
+    "first_three_maps_work_without_optional_assets": true,
+    "native_cache_decode_caveat": "RGBA+mipmap cache figures are texture byte counts, not app RAM or device GPU-driver allocations."
+  },
+  "cold_start": {
+    "scope": "Paired single cold starts, sequential; Chromium Android UA/DPR2, CPU2x, 12Mbps/90ms; external observation fixture, service worker disabled; no Android hardware",
+    "before_title_ms": 118554,
+    "after_title_ms": 88954,
+    "before_first_touch_to_play_ms": 2831,
+    "after_first_touch_to_play_ms": 1751,
+    "title_reduction_percent": 25.0,
+    "errors_before": [],
+    "errors_after": []
+  },
+  "actual_android_hardware_tested": false,
+  "native_public_downloads": false
+}
