@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#204e43">
+<title>정원 입구와 공격 예고 · 먀말레이드 v0.75.0</title>
+<style>
+*{box-sizing:border-box}
+:root{--green:#204e43;--sub:#68553d;--sep:#d7c6a9}
+body{margin:0;background:#f8f0e0;color:#36291e;font:16px/1.7 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main,nav{max-width:1024px;margin:auto;padding:0 clamp(16px,4vw,44px)}
+nav,.choices{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav{justify-content:space-between;padding-block:20px;color:var(--green);font-size:14px}
+a{color:var(--green);text-underline-offset:.2em}
+.play,button{display:inline-block;padding:10px 17px;font:bold 15px/1.5 system-ui;border:1px solid var(--sep);border-radius:30px;cursor:pointer;background:#fffaf0;color:var(--green);text-decoration:none}
+.play,button[aria-pressed=true]{color:#fff9e9;background:var(--green);border-color:var(--green)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #b05523;outline-offset:3px}
+header{padding:26px 0 10px;border-top:1px solid var(--sep)}
+h1,h2{font-family:Georgia,'Noto Serif KR',serif;letter-spacing:-.045em;line-height:1.28;color:var(--green);margin:8px 0 12px;text-wrap:balance}
+h1{font-size:clamp(30px,5.3vw,48px)}h2{font-size:clamp(24px,4vw,32px)}
+b.kicker{font-size:13px;letter-spacing:.09em;color:#984724}
+p{margin:0 0 18px;max-width:49em}
+figure{margin:12px 0 18px}
+img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #a68d65}
+figcaption,.sub{font-size:14px;color:var(--sub);margin:7px 0}
+section,footer{padding:28px 0;border-top:1px solid var(--sep);margin-top:20px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);background:#fffaf0;border-radius:14px;margin:18px 0;padding:17px 3px;text-align:center}
+.stats div+div{border-left:1px solid var(--sep)}
+.stats strong{display:block;color:var(--green);font-size:clamp(21px,4vw,31px);line-height:1.45}
+.stats span,table{font-size:14px}
+table{border-collapse:collapse;width:100%;margin-top:12px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;border-bottom:1px solid var(--sep);padding:9px 6px;vertical-align:top}
+th:nth-child(n+3),td:nth-child(n+3){text-align:right}
+td small{color:#9a451b;display:block;font-weight:bold}
+summary{cursor:pointer;font-weight:bold;color:var(--green);padding-block:10px}
+@media(max-width:520px){button{padding:10px 12px;font-size:14px}th,td{padding:7px 4px;font-size:13px}th:first-child{width:29%}th:nth-child(n+3){width:12%}nav,.stats span{font-size:13px}}
+</style>
+<nav><strong>먀말레이드 &nbsp; / &nbsp; v0.75.0</strong><a class="play" href="../?v=0.75.0">본편 플레이 ↗</a></nav>
+<main>
+<header>
+<b class="kicker">01 &nbsp; 금지된 정원 · 3-1</b>
+<h1>길 위에 선 먀말레이드</h1>
+<p>고양이의 발과 카메라는 같은 자리에 두고 배경을 고쳤어요. 아래에서 화면을 바꿔 보면, 고해상도 그림을 불러와도 왼쪽 기둥이 발밑으로 밀려오지 않아요.</p>
+</header>
+<div class="compare" aria-label="정원 입구 화면 비교"><figure data-label="수정 후 HD"><a href="v0750/garden.png"><img  width="1704" height="786" src="v0750/garden.png" alt="v0.75.0 · 고양이의 두 발이 포장길에 닿아요. 화면을 누르면 원본을 볼 수 있어요."></a><figcaption>v0.75.0 · 고양이의 두 발이 포장길에 닿아요. 화면을 누르면 원본을 볼 수 있어요.</figcaption></figure>
+<figure data-label="수정 전 HD"><a href="v0750/garden-old.png"><img loading="lazy" width="1704" height="786" src="v0750/garden-old.png" alt="v0.74.0 · 기둥이 발에 겹치고 수첩 버튼이 얼굴을 가렸어요."></a><figcaption>v0.74.0 · 기둥이 발에 겹치고 수첩 버튼이 얼굴을 가렸어요.</figcaption></figure>
+<figure data-label="수정 후 기본"><a href="v0750/garden-base.png"><img loading="lazy" width="1704" height="786" src="v0750/garden-base.png" alt="v0.75.0 · HD를 받기 전 기본 배경이에요. 돌담과 꽃의 위치를 비교해 보세요."></a><figcaption>v0.75.0 · HD를 받기 전 기본 배경이에요. 돌담과 꽃의 위치를 비교해 보세요.</figcaption></figure>
+</div>
+<p>여섯 맵을 줄인 뒤에도 HD 그림에는 예전 크기를 쓰고 있었어요. 각 맵의 바닥 크기에 맞춰 그림을 배치하고, 물체의 밑동을 기준으로 고양이와 적의 앞뒤를 따로 판정하도록 바꿨어요.</p>
+<p>3-1과 3-3의 출구를 포장길 안으로 옮기고, 3-1의 저장 수첩과 게이트가 겹치지 않게 배치했어요. 휴대폰에서는 입장할 때 모자를 가리던 구역 이름을 상단에 한 번만 표시해요.</p>
+<section>
+<b class="kicker">02 &nbsp; 핍의 피크닉 · PC</b>
+<h2>발끝을 가리던 성장 수첩</h2>
+<p>PC와 휴대폰에서 버튼의 폭을 글자 길이에 맞췄어요. 긴 목표를 고정해도 고양이가 다가오면 버튼이 반대편으로 비켜요. 누르고 있는 동안에는 그 자리에 머물러요.</p>
+<div class="compare" aria-label="핍 상점 수첩 비교"><figure data-label="수정 후"><a href="v0750/shop.png"><img loading="lazy" width="1280" height="800" src="v0750/shop.png" alt="v0.75.0 · 피크닉 매대 앞에서 왼쪽 아래 수첩이 발끝과 떨어져 있어요."></a><figcaption>v0.75.0 · 피크닉 매대 앞에서 왼쪽 아래 수첩이 발끝과 떨어져 있어요.</figcaption></figure>
+<figure data-label="수정 전"><a href="v0750/shop-old.png"><img loading="lazy" width="1280" height="800" src="v0750/shop-old.png" alt="v0.74.0 · 창고 노점, 피크닉, 마지막 쉼터에서 버튼이 고양이 영역에 닿았어요."></a><figcaption>v0.74.0 · 창고 노점, 피크닉, 마지막 쉼터에서 버튼이 고양이 영역에 닿았어요.</figcaption></figure>
+</div>
+</section>
+<section>
+<b class="kicker">03 &nbsp; 도서관과 항구</b>
+<h2>서랍장과 짐 앞을 지나갈 때</h2>
+<p>고양이가 앞에 서면 몸을 가리던 가구의 밑동을 다시 짚었어요. 같은 물체 뒤에 적이 있을 때는 적이 가려진 상태를 유지해요.</p>
+<div class="compare" aria-label="물체 바로 앞에서 선 모습"><figure data-label="2-3 서랍장"><a href="v0750/cabinet.png"><img loading="lazy" width="1704" height="786" src="v0750/cabinet.png" alt="2-3 · 서랍장 앞에 서면 모자까지 온전히 보여요."></a><figcaption>2-3 · 서랍장 앞에 서면 모자까지 온전히 보여요.</figcaption></figure>
+<figure data-label="4-1 부두"><a href="v0750/dock.png"><img loading="lazy" width="1704" height="786" src="v0750/dock.png" alt="4-1 · 짐을 쌓아 둔 부두에서 고양이가 자루와 그물 앞을 지나갈 수 있어요."></a><figcaption>4-1 · 짐을 쌓아 둔 부두에서 고양이가 자루와 그물 앞을 지나갈 수 있어요.</figcaption></figure>
+</div>
+</section>
+<section>
+<b class="kicker">04 &nbsp; 도서관 · 2-1</b>
+<h2>어디까지 움직여야 피할 수 있을까?</h2>
+<p>원거리 적이 쏘는 방향에 자주색 테두리와 밝은 안쪽 선을 더했어요. 양발의 가운데를 표시 밖으로 옮기면 그 경로의 탄을 피할 수 있어요. 깃털과 물방울에도 탄의 중심을 알아볼 수 있는 테두리를 넣었어요.</p>
+<div class="compare" aria-label="발사 예고 비교"><figure data-label="수정 후"><a href="v0750/lane.png"><img loading="lazy" width="1704" height="786" src="v0750/lane.png" alt="v0.75.0 · 발사 준비 동작의 72%까지 진행한 순간이에요."></a><figcaption>v0.75.0 · 발사 준비 동작의 72%까지 진행한 순간이에요.</figcaption></figure>
+<figure data-label="수정 전"><a href="v0750/lane-old.png"><img loading="lazy" width="1704" height="786" src="v0750/lane-old.png" alt="v0.74.0 · 이전 표시는 공중의 탄과 고양이 몸의 높이 차이를 반영하지 못했어요."></a><figcaption>v0.74.0 · 이전 표시는 공중의 탄과 고양이 몸의 높이 차이를 반영하지 못했어요.</figcaption></figure>
+</div>
+<p>실제 피격 범위와 피해량은 유지했어요. 탄이 몸에 닿는 위치를 발 기준으로 환산해 바닥 표시를 아래로 5픽셀 옮기고 양쪽 폭을 각각 5픽셀 넓혔어요. 원거리 적 5종의 예고선 양쪽에서 0.2픽셀 안팎의 피격 여부를 확인했어요.</p>
+</section>
+<section>
+<b class="kicker">05 &nbsp; 전체 맵 검수</b>
+<h2>길과 물체의 경계를 확인했어요</h2>
+<div class="stats"><div><strong>21곳</strong><span>전체 구역</span></div><div><strong>64곳</strong><span>걷기와 구르기</span></div><div><strong>7,463회</strong><span>경계 검사</span></div></div>
+<p>원화와 충돌선을 대조하고, 문제가 생기기 쉬운 지점마다 걷기와 구르기를 각각 시험했어요. 입장 직후와 출구가 열린 뒤의 경계, 전투 시작 위치와 이동 경로도 검사했어요.</p>
+<details open><summary>21개 구역별 조사 내역</summary>
+<table><thead><tr><th>구역</th><th>확인한 위치</th><th>지점</th><th>경계</th></tr></thead><tbody>
+<tr><td>1-1 벌 청소</td><td>왼쪽 벽등과 아래 화분 경계</td><td>2</td><td>314</td></tr>
+<tr><td>1-2 불 꺼진 통로</td><td>창고 벽 모서리와 통로</td><td>4</td><td>405</td></tr>
+<tr><td>1-3 상자 미로</td><td>수건장 두 곳과 오른쪽 통로</td><td>5</td><td>477</td></tr>
+<tr><td>1-B Big자루</td><td>왼쪽과 오른쪽 아래 등불</td><td>1</td><td>138</td></tr>
+<tr><td>핍의 창고 노점</td><td>매대 앞뒤와 출구</td><td>1</td><td>356</td></tr>
+<tr><td>2-1 도서관<small>HD 크기 수정</small></td><td>안쪽 서가와 모서리 책 더미</td><td>3</td><td>368</td></tr>
+<tr><td>2-2 속삭이는 서가<small>HD 크기 수정</small></td><td>탁자 두 곳과 사선 서가 앞뒤</td><td>3</td><td>531</td></tr>
+<tr><td>2-3 낙제생들의 아지트</td><td>서랍장 정면과 왼쪽 기둥 사이 통로</td><td>4</td><td>431</td></tr>
+<tr><td>2-B 꾹장님</td><td>양쪽 책상 위 책 더미</td><td>1</td><td>166</td></tr>
+<tr><td>핍의 열람실 노점</td><td>매대와 책장 옆 출구</td><td>1</td><td>398</td></tr>
+<tr><td>3-1 금지된 정원<small>HD 크기 수정</small></td><td>입구 돌담·잔디·아치, 출구 기둥과 저장 수첩</td><td>8</td><td>481</td></tr>
+<tr><td>3-2 자로 잰 수로</td><td>두 다리와 물 가장자리, 입구 오른쪽 기둥</td><td>9</td><td>559</td></tr>
+<tr><td>3-3 반듯한 산책로<small>HD 크기 수정</small></td><td>아치와 화단, 게이트 받침</td><td>6</td><td>390</td></tr>
+<tr><td>3-B 복붙냥</td><td>울타리 양쪽 끝과 계단</td><td>1</td><td>256</td></tr>
+<tr><td>핍의 피크닉</td><td>매대와 화분 줄</td><td>1</td><td>370</td></tr>
+<tr><td>4-1 절벽 길<small>HD 크기 수정</small></td><td>어시장 상자와 밧줄 기둥</td><td>3</td><td>346</td></tr>
+<tr><td>4-2 가라앉은 항구<small>HD 크기 수정</small></td><td>무너진 담과 다리 기둥</td><td>4</td><td>431</td></tr>
+<tr><td>4-3 등대 아래</td><td>차양과 나무 상자 앞뒤</td><td>4</td><td>422</td></tr>
+<tr><td>4-B 걸리버</td><td>계단 양쪽 난간 기둥</td><td>1</td><td>170</td></tr>
+<tr><td>마지막 쉼터</td><td>해안 경계와 출구</td><td>1</td><td>394</td></tr>
+<tr><td>5 봉인의 탑</td><td>계단 턱과 기둥 밑동</td><td>1</td><td>60</td></tr>
+</tbody></table>
+<p class="sub">지점은 걷기와 구르기를 시험한 위치 수, 경계는 바닥 가장자리를 향해 이동 판정을 확인한 횟수예요. 같은 경계도 입장과 출구 개방 시 각각 확인할 수 있어요.</p></details>
+</section>
+<footer>
+<h2>검사 환경과 업데이트 방법</h2>
+<p>내보낸 게임에 로컬 검사 장면을 연결해 PC 26장, 모바일 모사 38장을 기록했어요. 전체 맵에 직접 진입하는 방식으로 정해진 위치를 검사했어요. 모든 적 배치나 실제 휴대폰의 성능까지 확인한 것은 아니에요.</p>
+<p>이전 저장 기록을 쓸 수 있어요. 이전 버전이 보이면 인터넷에 연결한 뒤 게임 탭을 모두 닫고 다시 열어 타이틀의 <strong>v0.75.0</strong>을 확인해 주세요. 저장 공간을 지우면 진행 기록이 사라질 수 있어요.</p>
+<a class="play" href="../?v=0.75.0">게임 시작하기 ↗</a>
+</footer>
+</main>
+<script>
+for (const box of document.querySelectorAll('.compare')) {
+  const figures = [...box.querySelectorAll('figure')];
+  const group = document.createElement('div');
+  group.className = 'choices';
+  group.setAttribute('role', 'group');
+  group.setAttribute('aria-label', box.getAttribute('aria-label'));
+  const select = i => figures.forEach((fig, j) => {
+    fig.hidden = i !== j;
+    group.children[j].setAttribute('aria-pressed', String(i === j));
+  });
+  for (const [i, fig] of figures.entries()) {
+    const button = document.createElement('button');
+    button.textContent = fig.dataset.label;
+    button.onclick = () => select(i);
+    group.append(button);
+  }
+  box.prepend(group);
+  select(0);
+}
+</script>
+</html>

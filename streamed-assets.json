@@ -106,8 +106,8 @@
     }
   },
   "startup_maps": {
-    "before_bytes": 79167284,
-    "after_bytes": 70249172,
+    "before_bytes": 79174468,
+    "after_bytes": 70256356,
     "original_webp_bytes_preserved": true,
     "raw_maps": [
       "res://art/maps/substages/1-1.webp",
