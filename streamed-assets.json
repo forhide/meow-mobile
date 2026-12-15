@@ -26,16 +26,16 @@
       "payloads": 30
     },
     "harbour": {
-      "file": "art-v0.74-harbour.pck",
-      "bytes": 30776544,
-      "sha256": "e9b102a76ea41351031bf8639bccf14ac87e59761642a4865821cc7f47fa9f8b",
-      "payloads": 40
+      "file": "art-v0.76-harbour.pck",
+      "bytes": 30830888,
+      "sha256": "de68d7b99e7262ac01e7f039e474e12d0de1b3901db44176b310249b60c19ae4",
+      "payloads": 44
     },
     "tower": {
-      "file": "art-v0.74-tower.pck",
-      "bytes": 4144116,
-      "sha256": "bb5f53b327be430129e16b7177264ed6e232c4c04a291038e3bfc9c8a263cb49",
-      "payloads": 20
+      "file": "art-v0.76-tower.pck",
+      "bytes": 4094300,
+      "sha256": "70325b5c08b9fbe9e61fc3873443720ee5983f272296fc32633bbec9feea0fa8",
+      "payloads": 16
     }
   },
   "music": {
@@ -106,8 +106,8 @@
     }
   },
   "startup_maps": {
-    "before_bytes": 79174468,
-    "after_bytes": 70256356,
+    "before_bytes": 81006260,
+    "after_bytes": 72088148,
     "original_webp_bytes_preserved": true,
     "raw_maps": [
       "res://art/maps/substages/1-1.webp",
@@ -122,7 +122,7 @@
     "required_for_play": false,
     "directory": "hd/v0.74"
   },
-  "art_source_bytes": 118971372,
-  "art_bundle_bytes": 107426468,
+  "art_source_bytes": 118976764,
+  "art_bundle_bytes": 107430996,
   "music_source_bytes": 27739554
 }

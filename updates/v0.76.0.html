@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#204e43">
+<title>빗자루의 먼지탄과 걸리버의 새우깡 · 먀말레이드 v0.76.0</title>
+<style>
+*{box-sizing:border-box}
+:root{--green:#204e43;--sub:#68553d;--sep:#d7c6a9}
+body{margin:0;background:#f8f0e0;color:#36291e;font:16px/1.7 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main,nav{max-width:1024px;margin:auto;padding:0 clamp(16px,4vw,44px)}
+nav,.choices{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav{justify-content:space-between;padding-block:20px;color:var(--green);font-size:14px}
+a{color:var(--green);text-underline-offset:.2em}
+.play,button{display:inline-block;padding:10px 17px;font:bold 15px/1.5 system-ui;border:1px solid var(--sep);border-radius:30px;cursor:pointer;background:#fffaf0;color:var(--green);text-decoration:none}
+.play,button[aria-pressed=true]{color:#fff9e9;background:var(--green);border-color:var(--green)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #b05523;outline-offset:3px}
+header{padding:26px 0 10px;border-top:1px solid var(--sep)}
+h1,h2{font-family:Georgia,'Noto Serif KR',serif;letter-spacing:-.045em;line-height:1.28;color:var(--green);margin:8px 0 12px;text-wrap:balance}
+h1{font-size:clamp(30px,5.3vw,48px)}h2{font-size:clamp(24px,4vw,32px)}
+b.kicker{font-size:13px;letter-spacing:.09em;color:#984724}
+p{margin:0 0 18px;max-width:49em}
+figure{margin:12px 0 18px}
+img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #a68d65}
+figcaption,.sub{font-size:14px;color:var(--sub);margin:7px 0}
+section,footer{padding:28px 0;border-top:1px solid var(--sep);margin-top:20px}
+
+.detail{display:block;border-radius:14px;overflow:hidden;aspect-ratio:2.95}
+.detail img{width:220%;max-width:none;transform:translate(-27.27%,-27%);border:0;border-radius:0}
+figure a:focus-visible{outline-offset:4px}
+nav .play{white-space:nowrap}
+@media(max-width:520px){button{padding:9px 12px;font-size:14px}nav{font-size:13px}section,footer{margin-top:10px;padding:22px 0}.detail{aspect-ratio:2.1}.detail img{width:310%;transform:translate(-33.87%,-27%)}}
+</style>
+<nav><strong>먀말레이드 &nbsp; / &nbsp; v0.76.0</strong><a class="play" href="../?v=0.76.0">본편 플레이 ↗</a></nav>
+<main>
+<header>
+<b class="kicker">01 &nbsp; 창고 · 1-B</b>
+<h1>빗자루의 먼지 뭉치</h1>
+<p>빗자루가 세 가지 모양의 먼지를 흩뿌려요. 모자 위를 지나는 먼지 한 덩이를 찾아보세요. 전투 화면 위쪽에 구역 이름과 보스 체력바를 모아 날아오는 탄이 더 잘 보여요.</p>
+</header>
+<div class="compare" aria-label="창고에서 같은 공격 비교">
+<figure data-label="이번 버전"><a href="v0760/broom.jpg"><img width="1266" height="585" src="v0760/broom.jpg" alt="v0.76.0 · 둥근 먼지 사이로 짧은 지푸라기가 보여요."></a><figcaption>v0.76.0 · 둥근 먼지 사이로 짧은 지푸라기가 보여요.</figcaption></figure>
+<figure data-label="이전 버전"><a href="v0760/broom-before.jpg"><img width="1266" height="585" src="v0760/broom-before.jpg" alt="v0.75.0 · 같은 위치에서 빗자루가 부채꼴로 공격하는 순간이에요."></a><figcaption>v0.75.0 · 같은 위치에서 빗자루가 부채꼴로 공격하는 순간이에요.</figcaption></figure>
+</div>
+<p>분무기의 분홍 거품, 물뿌리개의 잎 달린 물방울, 정원 보스의 가시까지 적과 보스가 쏘는 투사체 그림 12종을 새로 그렸어요. 탄이 날아오는 속도와 맞는 범위는 그대로예요.</p>
+<section>
+<b class="kicker">02 &nbsp; 등대 · 4-B</b>
+<h2>새우깡을 받은 건 누구일까요?</h2>
+<p>마도서가 살짝 휜 새우깡을 던지면 가운데 앉은 걸리버가 부리 끝으로 받아먹어요. 눈이 빨갛게 변하기 직전까지, 부리 쪽부터 과자가 짧아지고 작은 부스러기가 튀어요.</p>
+<div class="compare" aria-label="걸리버의 새우깡을 장면별로 보기">
+<figure data-label="받는 순간"><a href="v0760/gull-bite.jpg" class="detail"><img width="1266" height="585" src="v0760/gull-bite.jpg" alt="걸리버가 끝을 문 순간이에요. 그림을 누르면 전체 장면이 열려요."></a><figcaption>걸리버가 끝을 문 순간이에요. 그림을 누르면 전체 장면이 열려요.</figcaption></figure>
+<figure data-label="던질 때"><a href="v0760/gull-air.jpg" class="detail"><img width="1266" height="585" src="v0760/gull-air.jpg" alt="마법이 걸린 새우깡이 한 바퀴 돌아 날아와요."></a><figcaption>마법이 걸린 새우깡이 한 바퀴 돌아 날아와요.</figcaption></figure>
+<figure data-label="한 입"><a href="v0760/gull-crunch.jpg" class="detail"><img width="1266" height="585" src="v0760/gull-crunch.jpg" alt="걸리버가 새우깡을 씹을 때 부스러기가 흩어져요."></a><figcaption>걸리버가 새우깡을 씹을 때 부스러기가 흩어져요.</figcaption></figure>
+<figure data-label="이전 버전"><a href="v0760/gull-before.jpg" class="detail"><img width="1266" height="585" src="v0760/gull-before.jpg" alt="v0.75.0 · 과자가 걸리버의 눈을 가렸어요."></a><figcaption>v0.75.0 · 과자가 걸리버의 눈을 가렸어요.</figcaption></figure>
+</div>
+</section>
+<section>
+<b class="kicker">03 &nbsp; 발걸음과 전투</b>
+<h2>짧은 다리로 한 걸음씩</h2>
+<p>먀말레이드와 일반 적이 조금 커졌어요. 먀말레이드는 발을 디딜 때 배가 살짝 눌리고, 모자 끝은 한 박자 늦게 따라와요. 피격 범위는 그대로예요.</p>
+<div class="compare" aria-label="먀말레이드의 걸음 비교">
+<figure data-label="이번 걸음"><a href="v0760/step.jpg"><img width="1126" height="703" src="v0760/step.jpg" alt="같은 거리를 걸었을 때의 모습이에요. 동전과 장비, 먼지탄은 비교를 위해 배치했어요."></a><figcaption>같은 거리를 걸었을 때의 모습이에요. 동전과 장비, 먼지탄은 비교를 위해 배치했어요.</figcaption></figure>
+<figure data-label="이전 걸음"><a href="v0760/step-before.jpg"><img width="1126" height="703" src="v0760/step-before.jpg" alt="v0.75.0 · 창고에서 같은 방향으로 걷는 모습이에요."></a><figcaption>v0.75.0 · 창고에서 같은 방향으로 걷는 모습이에요.</figcaption></figure>
+<figure data-label="주문 동작"><a href="v0760/spell.jpg"><img width="1266" height="585" src="v0760/spell.jpg" alt="지팡이를 내미는 방향으로 몸을 기울여요."></a><figcaption>지팡이를 내미는 방향으로 몸을 기울여요.</figcaption></figure>
+</div>
+<p>일반 전투 23곳에서 적들이 나타나는 자리를 더 넓게 벌렸어요. 등장 예고에 너무 가까이 다가가면 다른 자리를 다시 알려 줘요. 적들은 차례로 다가오거나 조준을 시작해요. 먀말레이드는 적이 나타나는 순간부터 먼저 공격할 수 있어요.</p>
+</section>
+<section>
+<b class="kicker">04 &nbsp; 성장 수첩</b>
+<h2>다음 지팡이와 장비 조합을 한눈에</h2>
+<p>수첩에서 지팡이를 고르면 다음 등급의 모습과 필요한 별을 볼 수 있어요. 장비 조합을 목표로 고르면 지금 착용한 장비가 조건을 얼마나 채웠는지도 보여요.</p>
+<div class="compare" aria-label="성장 수첩 사용 예시">
+<figure data-label="지팡이"><a href="v0760/wand.jpg"><img width="1266" height="585" src="v0760/wand.jpg" alt="지금 쓰는 지팡이와 다음 등급의 지팡이를 비교해 보세요."></a><figcaption>지금 쓰는 지팡이와 다음 등급의 지팡이를 비교해 보세요.</figcaption></figure>
+<figure data-label="조합 예시"><a href="v0760/recipe.jpg"><img width="1266" height="585" src="v0760/recipe.jpg" alt="각 조합을 완성할 수 있는 장비 예시예요."></a><figcaption>각 조합을 완성할 수 있는 장비 예시예요.</figcaption></figure>
+<figure data-label="목표 추적"><a href="v0760/tracked.jpg"><img width="1704" height="786" src="v0760/tracked.jpg" alt="휴대폰에서도 추적 중인 목표와 첫 조합을 함께 볼 수 있어요."></a><figcaption>휴대폰에서도 추적 중인 목표와 첫 조합을 함께 볼 수 있어요.</figcaption></figure>
+</div>
+</section>
+<footer>
+<h2>이어서 플레이하기</h2>
+<p>저장 기록은 같은 브라우저와 기기에서 이어져요. 예전 버전이 뜨면 인터넷에 연결한 뒤 열린 게임 탭과 홈 화면 앱을 모두 닫고 다시 열어 주세요. 타이틀에 <strong>v0.76.0</strong>이 보이면 최신 버전이에요. 브라우저 저장 데이터를 지우면 진행 기록도 사라질 수 있어요.</p>
+<a class="play" href="../?v=0.76.0">게임 시작하기 ↗</a>
+</footer>
+</main>
+<script>
+for (const box of document.querySelectorAll('.compare')) {
+  const figures = [...box.querySelectorAll('figure')];
+  const group = document.createElement('div');
+  group.className = 'choices';
+  group.setAttribute('role', 'group');
+  group.setAttribute('aria-label', box.getAttribute('aria-label'));
+  const select = i => figures.forEach((fig, j) => {
+    fig.hidden = i !== j;
+    group.children[j].setAttribute('aria-pressed', String(i === j));
+  });
+  for (const [i, fig] of figures.entries()) {
+    const button = document.createElement('button');
+    button.textContent = fig.dataset.label;
+    button.onclick = () => select(i);
+    group.append(button);
+  }
+  box.prepend(group);
+  select(0);
+}
+</script>
+</html>
