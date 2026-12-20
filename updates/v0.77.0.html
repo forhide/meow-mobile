@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#204e43">
+<title>다음 원정은 눈꽃 지팡이로 · 먀말레이드 v0.77.0</title>
+<style>
+*{box-sizing:border-box}
+:root{--green:#204e43;--sub:#68553d;--sep:#d7c6a9}
+body{margin:0;background:#f8f0e0;color:#36291e;font:16px/1.7 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main,nav{max-width:1024px;margin:auto;padding:0 clamp(16px,4vw,44px)}
+nav,.choices{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav{justify-content:space-between;padding-block:20px;color:var(--green);font-size:14px}
+a{color:var(--green);text-underline-offset:.2em}
+.play,button{display:inline-block;padding:10px 17px;font:bold 15px/1.5 system-ui;border:1px solid var(--sep);border-radius:30px;cursor:pointer;background:#fffaf0;color:var(--green);text-decoration:none}
+.play,button[aria-pressed=true]{color:#fff9e9;background:var(--green);border-color:var(--green)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #b05523;outline-offset:3px}
+header{padding:26px 0 10px;border-top:1px solid var(--sep)}
+h1,h2{font-family:Georgia,'Noto Serif KR',serif;letter-spacing:-.045em;line-height:1.28;color:var(--green);margin:8px 0 12px;text-wrap:balance}
+h1{font-size:clamp(30px,5.3vw,48px)}h2{font-size:clamp(24px,4vw,32px)}
+b.kicker{font-size:13px;letter-spacing:.09em;color:#984724}
+p{margin:0 0 18px;max-width:49em}
+figure{margin:12px 0 18px}
+img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #a68d65}
+figcaption,.sub{font-size:14px;color:var(--sub);margin:7px 0}
+section,footer{padding:28px 0;border-top:1px solid var(--sep);margin-top:20px}
+
+.detail{display:block;border-radius:14px;overflow:hidden;aspect-ratio:2.95}
+.detail img{width:220%;max-width:none;transform:translate(-27.27%,-27%);border:0;border-radius:0}
+figure a:focus-visible{outline-offset:4px}
+nav .play{white-space:nowrap}
+@media(max-width:520px){button{padding:9px 12px;font-size:14px}nav{font-size:13px}section,footer{margin-top:10px;padding:22px 0}.detail{aspect-ratio:2.1}.detail img{width:310%;transform:translate(-33.87%,-27%)}}
+</style>
+<nav><strong>먀말레이드 &nbsp; / &nbsp; v0.77.0</strong><a class="play" href="../?v=0.77.0">본편 플레이 ↗</a></nav>
+<main>
+<header><b class="kicker">01 &nbsp; 성장 수첩 · 영구 숙련</b><h1>다음 원정은 눈꽃 지팡이로</h1><p>얼음 파편을 한 번 쏴서 서로 다른 적 둘을 맞혀 보세요. 원정을 통틀어 세 번 성공하면 얼음 지팡이 +1과 벙어리장갑이 열려요. 장갑을 고르면 적을 50% 더 오래 느리게 만들 수 있어요.</p><div class="compare" aria-label="성장 수첩 · 영구 숙련">
+<figure data-label="조합 고르기"><a href="v0770/phone-pair.png"><img width="1704" height="786" src="v0770/phone-pair.png" alt="성장 수첩에서 눈송이 둘이서 숙련을 완성하고 출발 준비를 마친 화면"></a><figcaption>성장 수첩에서 눈송이 둘이서 숙련을 완성하고 출발 준비를 마친 화면</figcaption></figure>
+<figure data-label="다음 원정"><a href="v0770/phone-next-run.png"><img width="1704" height="786" src="v0770/phone-next-run.png" alt="첫 구역부터 얼음 지팡이를 든 먀말레이드"></a><figcaption>첫 구역부터 얼음 지팡이를 든 먀말레이드</figcaption></figure>
+<figure data-label="핍의 매대"><a href="v0770/shop.png"><img width="1266" height="585" src="v0770/shop.png" alt="영구 숙련으로 얻은 별과 연구 장식이 달린 매대"></a><figcaption>영구 숙련으로 얻은 별과 연구 장식이 달린 매대</figcaption></figure>
+</div><p>출발 전이나 원정을 마친 뒤 성장 수첩에서 영구 숙련을 열어 보세요. 지팡이와 특성을 한 번에 준비하거나 따로 골라도 돼요. 얼음·바람·물·돌·잎·번개·금속이 추가돼 총 아홉 가지 숙련에 도전할 수 있어요.</p></header>
+<section><b class="kicker">02 &nbsp; 장비 · 첫 강화</b><h2>첫 별을 달면 얼음 파편이 다섯 발</h2><p>강화할 장비를 고를 때 다음 주문이 어떻게 달라지는지 확인할 수 있어요. 핍의 일반 지팡이는 첫 강화부터 마지막 강화까지 모든 탄이 맞았을 때의 피해가 매번 늘어나요.</p><div class="compare" aria-label="장비 · 첫 강화">
+<figure data-label="보상 카드"><a href="v0770/ice.png"><img width="1266" height="585" src="v0770/ice.png" alt="첫 별을 얻을 때 얼음 파편이 세 발에서 다섯 발로 늘어나는 보상 안내"></a><figcaption>첫 별을 얻을 때 얼음 파편이 세 발에서 다섯 발로 늘어나는 보상 안내</figcaption></figure>
+<figure data-label="강화 후 발사"><a href="v0770/volley.png"><img width="1266" height="585" src="v0770/volley.png" alt="실제로 퍼져 나가는 얼음 파편 다섯 발"></a><figcaption>실제로 퍼져 나가는 얼음 파편 다섯 발</figcaption></figure>
+<figure data-label="핍의 지팡이"><a href="v0770/pip.png"><img width="1266" height="585" src="v0770/pip.png" alt="핍에게 재료를 주거나 원래 지팡이를 강화하는 두 가지 선택지"></a><figcaption>핍에게 재료를 주거나 원래 지팡이를 강화하는 두 가지 선택지</figcaption></figure>
+</div></section>
+<section><b class="kicker">03 &nbsp; 전투 · 움직임</b><h2>발자국을 따라 다음 무리로</h2><p>일반 구역에서는 길 위의 적을 보고 먼저 다가가거나 주문을 쏠 수 있어요. 먀말레이드와 적이 더 크게 보이고, 걷는 속도와 주문 발사도 빨라졌어요.</p><div class="compare" aria-label="전투 · 움직임">
+<figure data-label="길 위의 적들"><a href="v0770/patrol.png"><img width="1266" height="585" src="v0770/patrol.png" alt="첫 구역에서 먼저 보이는 적 무리"></a><figcaption>첫 구역에서 먼저 보이는 적 무리</figcaption></figure>
+<figure data-label="걸음과 먼지탄"><a href="v0770/step.png"><img width="1266" height="585" src="v0770/step.png" alt="통통하게 발을 내딛는 먀말레이드와 세 가지 먼지탄"></a><figcaption>통통하게 발을 내딛는 먀말레이드와 세 가지 먼지탄</figcaption></figure>
+</div></section>
+<section><b class="kicker">04 &nbsp; 도서관 · 정원 · 항구</b><h2>화단 앞에서는 길 위에 멈춰요</h2><p>걷거나 구를 때 양발이 닿는 자리를 기준으로 길 가장자리를 맞췄어요. 도서관의 등불과 항구의 밧줄 기둥 주변도 손봤어요. 정원 마지막 구역에서는 저장 수첩을 옮겨 출구를 비웠어요.</p><div class="compare" aria-label="도서관 · 정원 · 항구">
+<figure data-label="정원 · 수정 후"><a href="v0770/flowers-after.png"><img width="1266" height="585" src="v0770/flowers-after.png" alt="정원 입구 경계석 옆 길에 선 모습"></a><figcaption>정원 입구 경계석 옆 길에 선 모습</figcaption></figure>
+<figure data-label="정원 · 수정 전"><a href="v0770/flowers-before.png"><img width="1266" height="585" src="v0770/flowers-before.png" alt="정원 입구에서 발이 경계석에 걸친 모습"></a><figcaption>정원 입구에서 발이 경계석에 걸친 모습</figcaption></figure>
+<figure data-label="항구 · 수정 후"><a href="v0770/bollard-after.png"><img width="1266" height="585" src="v0770/bollard-after.png" alt="부둣가 기둥 옆에 멈춘 모습"></a><figcaption>부둣가 기둥 옆에 멈춘 모습</figcaption></figure>
+<figure data-label="항구 · 수정 전"><a href="v0770/bollard-before.png"><img width="1266" height="585" src="v0770/bollard-before.png" alt="부둣가 기둥을 밟았던 모습"></a><figcaption>부둣가 기둥을 밟았던 모습</figcaption></figure>
+</div></section>
+<section><b class="kicker">05 &nbsp; 이야기 · 시험 날</b><h2>먀말레이드가 내민 앞발</h2><p>시작과 엔딩에 삽화 열두 컷을 새로 넣었어요. 결말은 게임 안에서 만나 보세요.</p><div class="compare" aria-label="이야기 · 시험 날">
+<figure data-label="빈 앞발"><a href="v0770/paws.png"><img width="1266" height="585" src="v0770/paws.png" alt="빈 앞발을 내보이는 먀말레이드"></a><figcaption>빈 앞발을 내보이는 먀말레이드</figcaption></figure>
+<figure data-label="그을린 안경"><a href="v0770/glasses.png"><img width="1266" height="585" src="v0770/glasses.png" alt="시험 중에 그을린 안경"></a><figcaption>시험 중에 그을린 안경</figcaption></figure>
+</div></section>
+<footer><h2>이어서 플레이하기</h2>
+<p>이전에 쓰던 기기와 브라우저에서 열어 주세요. 타이틀에 v0.77.0이 보이지 않으면 인터넷에 연결하고 게임 탭과 홈 화면 앱을 모두 닫았다가 다시 열어 보세요. 저장 기록이 사라질 수 있으니 사이트 데이터는 지우지 마세요.</p>
+<a class="play" href="../?v=0.77.0">게임 시작하기 ↗</a></footer>
+</main>
+<script>
+for (const box of document.querySelectorAll('.compare')) {
+  const figures = [...box.querySelectorAll('figure')];
+  const group = document.createElement('div');
+  group.className = 'choices';
+  group.setAttribute('role', 'group');
+  group.setAttribute('aria-label', box.getAttribute('aria-label'));
+  const select = i => figures.forEach((fig, j) => {
+    fig.hidden = i !== j;
+    group.children[j].setAttribute('aria-pressed', String(i === j));
+  });
+  for (const [i, fig] of figures.entries()) {
+    const button = document.createElement('button');
+    button.textContent = fig.dataset.label;
+    button.onclick = () => select(i);
+    group.append(button);
+  }
+  box.prepend(group);
+  select(0);
+}
+</script>
+</html>
