@@ -2,16 +2,16 @@
   "texture_transcoding": false,
   "bundles": {
     "common": {
-      "file": "art-v0.74-common.pck",
-      "bytes": 26974060,
-      "sha256": "ef5ab5f544120f67dc86f711efec328a9c38cb450df9dbcb2e513e00d0236f7f",
-      "payloads": 86
+      "file": "art-v0.78-common.pck",
+      "bytes": 31927256,
+      "sha256": "867635ddc2c1414d303ad2e2842a8247a6109a8b8e971aa5cf86bb2c90bc22e5",
+      "payloads": 92
     },
     "storeroom": {
-      "file": "art-v0.74-storeroom.pck",
-      "bytes": 3695180,
-      "sha256": "cf13f93a79c2c6eea7249c26c789537f10fc1103490e48b31ca727996222ebb0",
-      "payloads": 10
+      "file": "art-v0.78-storeroom.pck",
+      "bytes": 5375728,
+      "sha256": "d69723eeda77e09e154a027f78d4748de37702210320c1ab071f7f028eaf6301",
+      "payloads": 12
     },
     "library": {
       "file": "art-v0.74-library.pck",
@@ -26,10 +26,10 @@
       "payloads": 30
     },
     "harbour": {
-      "file": "art-v0.76-harbour.pck",
-      "bytes": 30830888,
-      "sha256": "de68d7b99e7262ac01e7f039e474e12d0de1b3901db44176b310249b60c19ae4",
-      "payloads": 44
+      "file": "art-v0.78-harbour.pck",
+      "bytes": 32556220,
+      "sha256": "5c76802351e88ab76bebe19a97418557120237cebc255cbd86427ef24781354d",
+      "payloads": 46
     },
     "tower": {
       "file": "art-v0.76-tower.pck",
@@ -106,8 +106,8 @@
     }
   },
   "startup_maps": {
-    "before_bytes": 87801096,
-    "after_bytes": 78882984,
+    "before_bytes": 87806296,
+    "after_bytes": 78888184,
     "original_webp_bytes_preserved": true,
     "raw_maps": [
       "res://art/maps/substages/1-1.webp",
@@ -122,7 +122,7 @@
     "required_for_play": false,
     "directory": "hd/v0.74"
   },
-  "art_source_bytes": 118976988,
-  "art_bundle_bytes": 107430996,
+  "art_source_bytes": 127336320,
+  "art_bundle_bytes": 115790072,
   "music_source_bytes": 27739554
 }
