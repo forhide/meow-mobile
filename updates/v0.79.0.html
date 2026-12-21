@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#204e43">
+<title>한 발 피했더니, 세 발! · 먀말레이드 v0.79.0</title>
+<style>
+*{box-sizing:border-box}
+:root{--green:#204e43;--sub:#68553d;--sep:#d7c6a9}
+body{margin:0;background:#f8f0e0;color:#36291e;font:16px/1.7 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main,nav{max-width:1024px;margin:auto;padding:0 clamp(16px,4vw,44px)}
+nav,.choices{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav{justify-content:space-between;padding-block:20px;color:var(--green);font-size:14px}
+a{color:var(--green);text-underline-offset:.2em}
+.play,button{display:inline-block;padding:10px 17px;font:bold 15px/1.5 system-ui;border:1px solid var(--sep);border-radius:30px;cursor:pointer;background:#fffaf0;color:var(--green);text-decoration:none}
+.play,button[aria-pressed=true]{color:#fff9e9;background:var(--green);border-color:var(--green)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #b05523;outline-offset:3px}
+header{padding:26px 0 10px;border-top:1px solid var(--sep)}
+h1,h2{font-family:Georgia,'Noto Serif KR',serif;letter-spacing:-.045em;line-height:1.28;color:var(--green);margin:8px 0 12px;text-wrap:balance}
+h1{font-size:clamp(30px,5.3vw,48px)}h2{font-size:clamp(24px,4vw,32px)}
+b.kicker{font-size:13px;letter-spacing:.09em;color:#984724}
+p{margin:0 0 18px;max-width:49em}
+figure{margin:12px 0 18px}
+img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #a68d65}
+figcaption,.sub{font-size:14px;color:var(--sub);margin:7px 0}
+section,footer{padding:28px 0;border-top:1px solid var(--sep);margin-top:20px}
+
+
+h1{font-size:clamp(34px,6.1vw,66px);letter-spacing:-.055em;line-height:1.15;margin:12px 0 20px}
+h2{letter-spacing:-.03em} header{padding:32px 0 10px}
+button:focus-visible,a:focus-visible{outline:3px solid #aa461d;outline-offset:3px}
+figure a{display:block}figure[hidden]{display:none}
+nav .play{white-space:nowrap}footer{margin-bottom:35px}
+@media(max-width:520px){button{padding:9px 12px;font-size:14px}nav{font-size:13px}section,footer{margin-top:10px;padding:22px 0}}
+</style>
+<nav><strong>먀말레이드　/　v0.79.0</strong><a class="play" href="../?v=0.79.0">본편 플레이 ↗</a></nav>
+<main><header><b class="kicker">원정 소식　·　2026. 12. 21</b><h1>한 발 피했더니, 세 발!</h1>
+<p>분무기의 첫 공격을 피하고 바로 옆으로 한 걸음. 그런데 두 번째 공격은 그 자리까지 노려요. 이번 원정에서는 바닥에 펼쳐지는 경고선을 보고 빈틈을 찾아보세요.</p></header>
+<section><b class="kicker">01　전투</b><h2>두 번째 공격을 조심하세요</h2><p>일반 적 19종의 움직임과 공격을 다듬었어요. 책수레와 게가 가까이서 멈추면 다시 한 번 돌진할 수 있어요. 버섯과 해파리는 자기 주변을 공격한 다음, 먀말레이드가 가는 방향에 장판을 깔아요.</p><div class="choices" role="group" aria-label="두 번째 공격을 조심하세요"><button type="button" aria-pressed="true" aria-controls="shot-volley0">첫 공격</button><button type="button" aria-pressed="false" aria-controls="shot-volley1">다음 공격</button><button type="button" aria-pressed="false" aria-controls="shot-arrival3">등장 시작</button><button type="button" aria-pressed="false" aria-controls="shot-arrival24">착지</button></div><div aria-live="polite"><figure id="shot-volley0"><a href="v0790/volley0.png" aria-label="첫 공격 원본 보기"><img src="v0790/volley0.png" alt="분무기의 첫 공격은 한 줄이에요. 경고선 밖으로 빠져나가세요." width="1266" height="585"></a><figcaption>분무기의 첫 공격은 한 줄이에요. 경고선 밖으로 빠져나가세요.</figcaption></figure><figure id="shot-volley1" hidden><a href="v0790/volley1.png" aria-label="다음 공격 원본 보기"><img src="v0790/volley1.png" alt="두 번째는 부채꼴로 세 발이에요. 조금 더 거리를 벌리면 탄 사이의 틈도 넓어져요." width="1266" height="585"></a><figcaption>두 번째는 부채꼴로 세 발이에요. 조금 더 거리를 벌리면 탄 사이의 틈도 넓어져요.</figcaption></figure><figure id="shot-arrival3" hidden><a href="v0790/arrival3.png" aria-label="등장 시작 원본 보기"><img src="v0790/arrival3.png" alt="다음 무리가 나타나면 먼저 흐릿한 모습으로 자리를 잡아요." width="1266" height="585"></a><figcaption>다음 무리가 나타나면 먼저 흐릿한 모습으로 자리를 잡아요.</figcaption></figure><figure id="shot-arrival24" hidden><a href="v0790/arrival24.png" aria-label="착지 원본 보기"><img src="v0790/arrival24.png" alt="착지한 적이 공격하기 전에는 따로 경고가 나와요." width="1266" height="585"></a><figcaption>착지한 적이 공격하기 전에는 따로 경고가 나와요.</figcaption></figure></div></section>
+<section><b class="kicker">02　전투 후</b><h2>지팡이를 내려놓고, 앞발로 직접</h2><p>직접 돕기를 고르고 대상 가까이에서 상호작용 버튼이나 E를 눌러 보세요. 정리를 마치기 전에 멀어지면 도구를 내려놓아요.</p><div class="choices" role="group" aria-label="지팡이를 내려놓고, 앞발로 직접"><button type="button" aria-pressed="true" aria-controls="shot-detention">불씨</button><button type="button" aria-pressed="false" aria-controls="shot-dust">먼지</button><button type="button" aria-pressed="false" aria-controls="shot-books">책</button><button type="button" aria-pressed="false" aria-controls="shot-pots">화분</button><button type="button" aria-pressed="false" aria-controls="shot-nets">그물</button></div><div aria-live="polite"><figure id="shot-detention"><a href="v0790/detention.png" aria-label="불씨 원본 보기"><img src="v0790/detention.png" alt="물뿌리개를 기울여 남은 불씨에 물을 부어요. 말풍선은 반대편에 떠요." width="1266" height="585"></a><figcaption>물뿌리개를 기울여 남은 불씨에 물을 부어요. 말풍선은 반대편에 떠요.</figcaption></figure><figure id="shot-dust" hidden><a href="v0790/dust.png" aria-label="먼지 원본 보기"><img src="v0790/dust.png" alt="빗자루를 앞뒤로 쓸 때마다 먼지가 폴폴 일어요." width="1266" height="585"></a><figcaption>빗자루를 앞뒤로 쓸 때마다 먼지가 폴폴 일어요.</figcaption></figure><figure id="shot-books" hidden><a href="v0790/books.png" aria-label="책 원본 보기"><img src="v0790/books.png" alt="흩어진 책을 한 권씩 들어 줄을 맞춰요." width="1266" height="585"></a><figcaption>흩어진 책을 한 권씩 들어 줄을 맞춰요.</figcaption></figure><figure id="shot-pots" hidden><a href="v0790/pots.png" aria-label="화분 원본 보기"><img src="v0790/pots.png" alt="시든 화분 쪽으로 물줄기가 쏟아져요." width="1266" height="585"></a><figcaption>시든 화분 쪽으로 물줄기가 쏟아져요.</figcaption></figure><figure id="shot-nets" hidden><a href="v0790/nets.png" aria-label="그물 원본 보기"><img src="v0790/nets.png" alt="가위가 그물의 매듭을 따라 움직이며 끊어 줘요." width="1266" height="585"></a><figcaption>가위가 그물의 매듭을 따라 움직이며 끊어 줘요.</figcaption></figure></div></section>
+<section><b class="kicker">03　첫 수업</b><h2>과녁만 무사한 이유</h2><p>파이어볼이 되돌아와 터진 다음에 두 마법사의 모습이 바뀌어요. 교수님의 마지막 한마디까지 같은 사고를 한 번만 보여 줘요.</p><div class="choices" role="group" aria-label="과녁만 무사한 이유"><button type="button" aria-pressed="true" aria-controls="shot-beat3-55">돌아오는 불꽃</button><button type="button" aria-pressed="false" aria-controls="shot-beat5-6">폭발 직후</button><button type="button" aria-pressed="false" aria-controls="shot-page9">교수님의 판정</button></div><div aria-live="polite"><figure id="shot-beat3-55"><a href="v0790/beat3.55.png" aria-label="돌아오는 불꽃 원본 보기"><img src="v0790/beat3.55.png" alt="과녁을 지나친 불꽃이 뒤로 돌아와요." width="1266" height="585"></a><figcaption>과녁을 지나친 불꽃이 뒤로 돌아와요.</figcaption></figure><figure id="shot-beat5-6" hidden><a href="v0790/beat5.6.png" aria-label="폭발 직후 원본 보기"><img src="v0790/beat5.6.png" alt="연기가 걷히면 교수님과 먀말레이드의 털이 부스스해져요." width="1266" height="585"></a><figcaption>연기가 걷히면 교수님과 먀말레이드의 털이 부스스해져요.</figcaption></figure><figure id="shot-page9" hidden><a href="v0790/page9.png" aria-label="교수님의 판정 원본 보기"><img src="v0790/page9.png" alt="교수님이 안경을 고쳐 쓰고 지하 창고 청소를 명령해요." width="1266" height="585"></a><figcaption>교수님이 안경을 고쳐 쓰고 지하 창고 청소를 명령해요.</figcaption></figure></div></section>
+<section><b class="kicker">04　이동과 상점</b><h2>조금 더 가볍게, 통통</h2><p>먀말레이드가 정면을 볼 때 가로 폭을 줄이고, 걸을 때는 발을 작게 내딛도록 다듬었어요. 핍의 상점에선 이제 안내 문구 너머로 얼굴을 찾을 필요가 없어요.</p><div class="choices" role="group" aria-label="조금 더 가볍게, 통통"><button type="button" aria-pressed="true" aria-controls="shot-pip_picnic">핍의 피크닉</button><button type="button" aria-pressed="false" aria-controls="shot-idle">정면</button><button type="button" aria-pressed="false" aria-controls="shot-walk1">걷기</button></div><div aria-live="polite"><figure id="shot-pip_picnic"><a href="v0790/pip_picnic.png" aria-label="핍의 피크닉 원본 보기"><img src="v0790/pip_picnic.png" alt="가로 화면에서 상점 안내가 아래쪽 조작 버튼 사이에 표시돼요." width="1266" height="585"></a><figcaption>가로 화면에서 상점 안내가 아래쪽 조작 버튼 사이에 표시돼요.</figcaption></figure><figure id="shot-idle" hidden><a href="v0790/idle.png" aria-label="정면 원본 보기"><img src="v0790/idle.png" alt="가만히 서 있는 모습이에요." width="1266" height="585"></a><figcaption>가만히 서 있는 모습이에요.</figcaption></figure><figure id="shot-walk1" hidden><a href="v0790/walk1.png" aria-label="걷기 원본 보기"><img src="v0790/walk1.png" alt="걷는 동안 몸은 살짝 들리고 발끝은 배 아래로 모여요." width="1266" height="585"></a><figcaption>걷는 동안 몸은 살짝 들리고 발끝은 배 아래로 모여요.</figcaption></figure></div></section>
+<footer><h2>원정을 떠나기 전에</h2><p>첫 구역에서 쓰지 않는 그림은 해당 장소에 도착할 때 불러와요. 다음 장의 그림과 음악을 받으려면 인터넷 연결이 필요해요. 이전 버전이 보이면 열어 둔 게임 창을 모두 닫고 다시 접속하세요. 진행 기록을 유지하려면 브라우저의 사이트 데이터를 보관해 주세요.</p><p><a class="play" href="../?v=0.79.0">원정 시작 ↗</a></p><p class="sub">휴대폰 비율로 촬영한 개발 빌드예요. 동작을 비교하기 위해 적과 미션의 위치를 고정했어요. 그림을 누르면 크게 볼 수 있어요.</p></footer></main>
+<script>
+for(const section of document.querySelectorAll('section')){
+ for(const button of section.querySelectorAll('button')){
+  button.addEventListener('click',()=>{
+   for(const option of section.querySelectorAll('button')){
+    option.setAttribute('aria-pressed',String(option===button))
+    document.getElementById(option.getAttribute('aria-controls')).hidden=option!==button
+   }
+  })
+ }
+}
+</script>
+</html>

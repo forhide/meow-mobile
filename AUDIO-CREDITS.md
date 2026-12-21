@@ -15,6 +15,11 @@ Added on 2026-11-15:
 - Pastel Shop Melody — Pip's first shop (Pip's Picnic).
 - Buant Teamwork — the failed wizards' area.
 
+Added on 2026-11-17:
+
+- "08. midboss_folio_warden" — the reading-room midboss, the Folio Warden ("an overly strict, very large book").
+- "09. ordered_promenade" — the Ordered Promenade ("a pretty but overly tidy garden").
+
 These are supplied recordings, not compositions by Codex. Original MP3 files,
 upload filenames and SHA256 are preserved in tools/audio/sources/user_music/
 (kept outside the working tree; `python3 tools/fetch_originals.py --history` restores it).

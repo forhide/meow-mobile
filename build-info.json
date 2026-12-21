@@ -1,22 +1,17 @@
 {
-  "version": "0.78.0",
-  "runtime_source_commit": "2e0efe98780f60cac9dc38d1f3c58d9d4cc49d8a",
-  "review_source_commit": "9abc666a25a3f370748658d672fc9569a3c814eb",
+  "version": "0.79.0",
   "main_pack": {
-    "version": "0.78.0",
-    "main_pack": "game-v0.78.0.pck",
-    "bytes": 78888184,
-    "sha256": "23499fb235a6861609393c8b17c00ffdaf1f72a0be7b45c6e34a6fb853561e8c",
+    "version": "0.79.0",
+    "main_pack": "game-v0.79.0.pck",
+    "bytes": 76198252,
+    "sha256": "ba532dccef98e405ec1c3c24f00e8086d64e16b72553a1abb974b54b8e9c3ce9",
     "pack_bytes_changed": false,
     "user_directory_changed": false,
     "removed_editor_sidecars": 0
   },
-  "profile_schema": 3,
-  "normal_user_directory_unchanged": true,
-  "review_saves_stay_separate": true,
   "tests": {
     "suites": 84,
-    "checks": 7090,
+    "checks": 7202,
     "failures": 0,
     "real_android_hardware_tested": false,
     "windows_macos_runtime_tested": false,
@@ -24,38 +19,7 @@
     "legacy_save_reloaded": true,
     "desktop_and_mobile_browser_emulation": true
   },
-  "qa_fixtures_shipped": false,
   "files": [
-    {
-      "file": "art-v0.74-garden.pck",
-      "bytes": 21210656,
-      "sha256": "edc09516bac3deecdb1472ffc5502c7c1feea8be556c6fd0861df56322da9b52",
-      "git_blob": "75f328b668374bea7999c30c673c91fa77a432e5"
-    },
-    {
-      "file": "art-v0.74-library.pck",
-      "bytes": 20625912,
-      "sha256": "08a477c2e12386d1dea6d4e03ad580477d81eda824c0bb15524f49b92c9f1a80",
-      "git_blob": "59875ba8c82874cf2be05ea1a9384068eed7f3a4"
-    },
-    {
-      "file": "art-v0.76-tower.pck",
-      "bytes": 4094300,
-      "sha256": "70325b5c08b9fbe9e61fc3873443720ee5983f272296fc32633bbec9feea0fa8",
-      "git_blob": "89bb1624a2c02bc64a5ce0844b0810e8689518dd"
-    },
-    {
-      "file": "art-v0.78-common.pck",
-      "bytes": 31927256,
-      "sha256": "867635ddc2c1414d303ad2e2842a8247a6109a8b8e971aa5cf86bb2c90bc22e5",
-      "git_blob": "2fcbb55c40c2be2745ac081a8000dfe30fde3a0e"
-    },
-    {
-      "file": "art-v0.78-harbour.pck",
-      "bytes": 32556220,
-      "sha256": "5c76802351e88ab76bebe19a97418557120237cebc255cbd86427ef24781354d",
-      "git_blob": "e9fa851bbb962dfb957d6a9b8e078cc644cd211c"
-    },
     {
       "file": "art-v0.78-storeroom.pck",
       "bytes": 5375728,
@@ -63,10 +27,52 @@
       "git_blob": "51ba9bb578ccd53e9c7b897358a6e6809b50fb2f"
     },
     {
-      "file": "game-v0.78.0.pck",
-      "bytes": 78888184,
-      "sha256": "23499fb235a6861609393c8b17c00ffdaf1f72a0be7b45c6e34a6fb853561e8c",
-      "git_blob": "74d92b2c9bdb5ef39af715b50a91f84f855ceb75"
+      "file": "art-v0.79-boss.pck",
+      "bytes": 4085140,
+      "sha256": "71c84ec708da442d472fd3e227de0217c6a115bade91e6d7724ef59547650e32",
+      "git_blob": "afa86a222dae775b203eee48943c8dbbbc2c1c7f"
+    },
+    {
+      "file": "art-v0.79-common.pck",
+      "bytes": 14276548,
+      "sha256": "a70540ffee545733bb5a03eda24f750bc425422454c25f8da8b48273a382277b",
+      "git_blob": "e4291e01c9b4cd19d6a5a8ae9f995db0c8b7cfe8"
+    },
+    {
+      "file": "art-v0.79-garden.pck",
+      "bytes": 22795624,
+      "sha256": "28af012f857173d450a564b5de8e59581f07f59a34c024621168eeda10b26065",
+      "git_blob": "88ee177f86a3bc2211ade8e2caeb9edb9e8c9e06"
+    },
+    {
+      "file": "art-v0.79-harbour.pck",
+      "bytes": 37149588,
+      "sha256": "360ec094e2816ca4e5559286fdfb2ee459d8b6b34e2e594df1c3ae49763b58d0",
+      "git_blob": "2faff77826261f5d4d58426e2af244f369058963"
+    },
+    {
+      "file": "art-v0.79-library.pck",
+      "bytes": 22224696,
+      "sha256": "8d62ce2c27f9ca478b5ea05c14e95b7c5978c3a65dc717b97fbd9034ba418f28",
+      "git_blob": "10edd41c6f9fed08f12d622de341fc0928698403"
+    },
+    {
+      "file": "art-v0.79-shops.pck",
+      "bytes": 5924708,
+      "sha256": "de04078c8ba707cdad2a272651c79cee7e5f639d564e0d1e684af1401ccdaf41",
+      "git_blob": "1496d0cbcfc231eb4da009206edbffbd661995fa"
+    },
+    {
+      "file": "art-v0.79-tower.pck",
+      "bytes": 6661900,
+      "sha256": "bc36fd19227289e2f4ff3f4e4d5dbd49f24507808736586bea1532e1d7509bb3",
+      "git_blob": "6b4c4d781d4a53af14f1ac481974fb9f9ae5a888"
+    },
+    {
+      "file": "game-v0.79.0.pck",
+      "bytes": 76198252,
+      "sha256": "ba532dccef98e405ec1c3c24f00e8086d64e16b72553a1abb974b54b8e9c3ce9",
+      "git_blob": "b6940c7a9e33e513b72c2535fda990ea6a5b69f5"
     },
     {
       "file": "hd/v0.74/1-1_0_0.webp",
@@ -7019,8 +7025,8 @@
     {
       "file": "index.html",
       "bytes": 8828,
-      "sha256": "e898c19075d0e12e6362c217acee63a9b9aee5c79ef6a7bb8845e46af5604de7",
-      "git_blob": "ea5377863efc10d8a63af3c1e408be7a2bc0dfcd"
+      "sha256": "0185f60de872df335d009f0d5801f88a1a52357ab8d40fe29ab20b53858309d3",
+      "git_blob": "53bcfc2b2c67acb2eb3638db4b5812f570b5ca06"
     },
     {
       "file": "index.icon.png",
@@ -7055,8 +7061,8 @@
     {
       "file": "index.service.worker.js",
       "bytes": 5837,
-      "sha256": "fcecd371c5d75874e793ea40cb3f9d37df7b8c527a2fe36fce12a49faccaac68",
-      "git_blob": "26e84f9faa7be2d99deaf568deeb98301d05592c"
+      "sha256": "fd05b8a02518ba8da9e8958f9d5f3b817f5f4848cf50d5465ea8d15f522dc85c",
+      "git_blob": "959d84aedd53eb75a0a390d28c8a8cb4c63f7b70"
     },
     {
       "file": "index.wasm",
@@ -7067,8 +7073,8 @@
     {
       "file": "main-pack.json",
       "bytes": 260,
-      "sha256": "5588758cf17742355506b76cc42558fafd82fd45699cf5a2bbd73df499263269",
-      "git_blob": "0fb6291e55bb798640c2ea519145473e51930bc7"
+      "sha256": "810c8f488b3aff76fe0d5e2860c2f9af0ee597ea58eacfa32cd3981917964f1c",
+      "git_blob": "180c1c00ab413785a9c2e996140483af47ff3ae4"
     },
     {
       "file": "music/boss.ogg",
@@ -7150,9 +7156,15 @@
     },
     {
       "file": "streamed-assets.json",
-      "bytes": 4063,
-      "sha256": "e4ad727c134aa0041307c67323fa605b5b501bb5bce3cda7925acfe00f634d0b",
-      "git_blob": "22fb9f06399aae3215fffd243085e237b7738d9c"
+      "bytes": 4436,
+      "sha256": "ff027fb9b566c9952765b14fccb54973eef030384de34836ffd4f1798369c147",
+      "git_blob": "9d203780e5473bf47f7019105d4dd8e573100e23"
     }
-  ]
+  ],
+  "runtime_source_commit": "67017996169414c3366d0a788cb6ac3b5e9c023c",
+  "review_source_commit": "b036a8fbf05f3290cb5bdceae046b84dfea48a35",
+  "profile_schema": 3,
+  "normal_user_directory_unchanged": true,
+  "review_saves_stay_separate": true,
+  "qa_fixtures_shipped": false
 }
