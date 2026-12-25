@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#204e43">
+<title>지도를 펼쳐 봐, 먀말레이드! · v0.81.0</title>
+<style>
+*{box-sizing:border-box}
+:root{--green:#204e43;--sub:#68553d;--sep:#d7c6a9}
+body{margin:0;background:#f8f0e0;color:#36291e;font:16px/1.7 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main,nav{max-width:1024px;margin:auto;padding:0 clamp(16px,4vw,44px)}
+nav,.choices{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav{justify-content:space-between;padding-block:20px;color:var(--green);font-size:14px}
+a{color:var(--green);text-underline-offset:.2em}
+.play,button{display:inline-block;padding:10px 17px;font:bold 15px/1.5 system-ui;border:1px solid var(--sep);border-radius:30px;cursor:pointer;background:#fffaf0;color:var(--green);text-decoration:none}
+.play,button[aria-pressed=true]{color:#fff9e9;background:var(--green);border-color:var(--green)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #b05523;outline-offset:3px}
+header{padding:26px 0 10px;border-top:1px solid var(--sep)}
+h1,h2{font-family:Georgia,'Noto Serif KR',serif;letter-spacing:-.045em;line-height:1.28;color:var(--green);margin:8px 0 12px;text-wrap:balance}
+h1{font-size:clamp(30px,5.3vw,48px)}h2{font-size:clamp(24px,4vw,32px)}
+b.kicker{font-size:13px;letter-spacing:.09em;color:#984724}
+p{margin:0 0 18px;max-width:49em}
+figure{margin:12px 0 18px}
+img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #a68d65}
+figcaption,.sub{font-size:14px;color:var(--sub);margin:7px 0}
+section,footer{padding:28px 0;border-top:1px solid var(--sep);margin-top:20px}
+
+
+h1{font-size:clamp(34px,6.1vw,66px);letter-spacing:-.055em;line-height:1.15;margin:12px 0 20px}
+h2{letter-spacing:-.03em} header{padding:32px 0 10px}
+button:focus-visible,a:focus-visible{outline:3px solid #aa461d;outline-offset:3px}
+figure a{display:block}figure[hidden]{display:none}
+nav .play{white-space:nowrap}footer{margin-bottom:35px}
+@media(max-width:520px){button{padding:9px 12px;font-size:14px}nav{font-size:13px}section,footer{margin-top:10px;padding:22px 0}}
+h1{font-size:clamp(32px,5.4vw,56px);line-height:1.24}
+small{display:inline-block;color:#745033;font-weight:600}
+.choices{margin-top:16px} .choices button{min-width:104px}
+figure{margin:14px auto 0}footer p{max-width:45em}
+@media(max-width:500px){nav .play{padding:8px 13px}h1{max-width:9em}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.duo figure{margin:0} .duo img{aspect-ratio:8/5}
+@media(max-width:580px){.duo{grid-template-columns:1fr}}
+</style>
+<link rel="icon" href="../index.icon.png">
+<nav><strong>먀말레이드　/　v0.81.0</strong><a class="play" href="../?v=0.81.0">본편 플레이 ↗</a></nav>
+<main><header><b class="kicker">원정 소식　·　2026. 12. 25</b>
+<h1>지도를 펼쳐 봐, 먀말레이드!</h1>
+<p>정원 저편의 문까지 길이 어떻게 이어질까요? 휴대폰으로 원정 중이라면 화면 위의 <strong>지도</strong>나 스테이지 이름을 눌러 보세요. 지도를 펼치는 동안 전투가 잠시 멈춰요.</p>
+<figure><a href="v0810/garden-map.png"><img alt="금지된 정원 전체 지도와 현재 위치, 여섯 마리의 적, 잠긴 출구" src="v0810/garden-map.png" width="1266" height="585"></a>
+<figcaption>고양이 얼굴이 지금 내 위치예요. 발바닥은 이번 전투에 남은 적, 문은 출구를 가리켜요. 계속하기를 누르면 같은 자리로 돌아갑니다.</figcaption></figure>
+<p class="sub">모바일 일반 스테이지 12곳에서 쓸 수 있어요. 보스전과 핍 상점은 기존 화면을 유지해요.</p></header>
+<section><b class="kicker">3-1　금지된 정원</b><h2>화단 너머까지 한눈에</h2><p>휴대폰에서 길이 더 멀리 보이도록 시야를 넓혔어요. 조작 버튼은 손에 익은 크기를 유지했어요. 두 화면을 바꿔 가며 정원 입구에서 어디까지 보이는지 비교해 보세요.</p><div class="choices" role="group" aria-label="3-1　금지된 정원 화면 비교"><button type="button" aria-pressed="true" aria-controls="garden-after">이번 원정</button><button type="button" aria-pressed="false" aria-controls="garden-before">이전 원정</button></div><figure id="garden-after"><a href="v0810/garden-after.png"><img src="v0810/garden-after.png" width="1266" height="585" alt="3-1　금지된 정원 모바일 화면 v0.81.0"></a><figcaption>v0.81.0 · 3-1　금지된 정원 · 1266 × 585 터치 화면</figcaption></figure>
+<figure id="garden-before" hidden><a href="v0810/garden-before.png"><img src="v0810/garden-before.png" width="1266" height="585" alt="3-1　금지된 정원 모바일 화면 v0.80.0"></a><figcaption>v0.80.0 · 3-1　금지된 정원 · 1266 × 585 터치 화면</figcaption></figure>
+</section>
+<section><b class="kicker">1-1　벌 청소</b><h2>다음 공격이 더 잘 보여요</h2><p>폭발하거나 벽에 부딪쳐도 화면이 흔들리지 않아요. 상단 카드에 고양이나 적이 가려지면 겹치는 카드가 살짝 투명해집니다.</p><div class="choices" role="group" aria-label="1-1　벌 청소 화면 비교"><button type="button" aria-pressed="true" aria-controls="detention-after">이번 원정</button><button type="button" aria-pressed="false" aria-controls="detention-before">이전 원정</button></div><figure id="detention-after"><a href="v0810/detention-after.png"><img src="v0810/detention-after.png" width="1266" height="585" alt="1-1　벌 청소 모바일 화면 v0.81.0"></a><figcaption>v0.81.0 · 1-1　벌 청소 · 1266 × 585 터치 화면</figcaption></figure>
+<figure id="detention-before" hidden><a href="v0810/detention-before.png"><img src="v0810/detention-before.png" width="1266" height="585" alt="1-1　벌 청소 모바일 화면 v0.80.0"></a><figcaption>v0.80.0 · 1-1　벌 청소 · 1266 × 585 터치 화면</figcaption></figure>
+</section>
+<section><b class="kicker">창고에서 항구까지</b><h2>빗자루도 자기 할 일이 있어요</h2>
+<p>전투가 시작되기 전, 빗자루는 바닥을 쓸고 소라게는 옆으로 걸어요. 가까이 다가가거나 옆에 있던 친구가 맞으면 그쪽을 돌아봅니다. 돌아보는 순간과 공격을 예고하는 순간을 잘 살펴보세요.</p>
+<div class="duo"><figure><img src="v0810/detention.gif" alt="쓱쓱 바닥을 쓰는 빗자루와 대걸레" width="576" height="360"><figcaption>창고의 청소 시간</figcaption></figure>
+<figure><img src="v0810/harbour_cliff.gif" alt="옆걸음으로 바닷가를 오가는 소라게" width="576" height="360"><figcaption>항구의 소라게 산책</figcaption></figure></div>
+<p class="sub">작은 움직임이 잘 보이도록 가까이서 촬영했어요.</p></section>
+<footer><h2>다시 원정 갈 시간!</h2>
+<p>타이틀의 왼쪽 아래에서 v0.81.0을 확인하세요. 이전 버전이 보인다면 인터넷에 연결한 뒤 게임 창을 모두 닫고 다시 열어 주세요. 저장 기록을 지키려면 사이트 데이터를 유지해 주세요.</p>
+<a class="play" href="../?v=0.81.0">원정 시작하기 ↗</a></footer></main>
+<script>
+for(const section of document.querySelectorAll('section')){
+ for(const button of section.querySelectorAll('button')){
+  button.addEventListener('click',()=>{
+   for(const option of section.querySelectorAll('button')){
+    option.setAttribute('aria-pressed',String(option===button))
+    document.getElementById(option.getAttribute('aria-controls')).hidden=option!==button
+   }
+  })
+ }
+}
+</script>
+</html>

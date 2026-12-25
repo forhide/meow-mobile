@@ -1,8 +1,8 @@
 {
-  "version": "0.80.0",
-  "main_pack": "game-v0.80.0.pck",
-  "bytes": 76201564,
-  "sha256": "cc987499debf160e2424ee88d3da25a0b94b948ef54df739bf81d8aa3a0c4706",
+  "version": "0.81.0",
+  "main_pack": "game-v0.81.0.pck",
+  "bytes": 76218304,
+  "sha256": "241198f35e09b27f58cde2c34d07924717190255bdc5fdd42c205755855d0c08",
   "pack_bytes_changed": false,
   "user_directory_changed": false,
   "removed_editor_sidecars": 0
