@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#204e43">
+<title>빗자루가 상자에 쿵! · 먀말레이드 v0.83.0</title>
+<style>
+*{box-sizing:border-box}
+:root{--green:#204e43;--sub:#68553d;--sep:#d7c6a9}
+body{margin:0;background:#f8f0e0;color:#36291e;font:16px/1.7 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main,nav{max-width:1024px;margin:auto;padding:0 clamp(16px,4vw,44px)}
+nav,.choices{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav{justify-content:space-between;padding-block:20px;color:var(--green);font-size:14px}
+a{color:var(--green);text-underline-offset:.2em}
+.play,button{display:inline-block;padding:10px 17px;font:bold 15px/1.5 system-ui;border:1px solid var(--sep);border-radius:30px;cursor:pointer;background:#fffaf0;color:var(--green);text-decoration:none}
+.play,button[aria-pressed=true]{color:#fff9e9;background:var(--green);border-color:var(--green)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #b05523;outline-offset:3px}
+header{padding:26px 0 10px;border-top:1px solid var(--sep)}
+h1,h2{font-family:Georgia,'Noto Serif KR',serif;letter-spacing:-.045em;line-height:1.28;color:var(--green);margin:8px 0 12px;text-wrap:balance}
+h1{font-size:clamp(30px,5.3vw,48px)}h2{font-size:clamp(24px,4vw,32px)}
+b.kicker{font-size:13px;letter-spacing:.09em;color:#984724}
+p{margin:0 0 18px;max-width:49em}
+
+main,nav{max-width:980px}
+nav{gap:12px}header{padding-block:26px 4px}
+p{max-width:42rem}
+h2{margin-top:6px}
+section,footer{border-top:1px solid var(--sep);padding:26px 0 32px}
+footer{margin-bottom:24px}footer p,figcaption{font-size:15px;color:var(--sub)}
+b.kicker{color:#9e4924}
+figure{margin:0}
+figcaption{margin-top:8px}
+a.frame{display:block;position:relative;overflow:hidden;border-radius:12px;background:#e8d9bd;isolation:isolate}
+.frame img{display:block;height:auto;position:absolute;max-width:none;top:0;left:0}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.atlas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
+strong{color:var(--green)}
+.atlas strong{display:block;margin-bottom:3px}
+.choices{margin:0 0 14px}
+[hidden]{display:none}
+@media(max-width:660px){.pair{grid-template-columns:1fr}.atlas{grid-template-columns:1fr;gap:24px}.atlas figure{display:grid;grid-template-columns:minmax(130px,48%) 1fr;gap:14px;align-items:center}button{padding:9px 13px}nav{font-size:13px}.play{padding:10px 14px}figcaption{font-size:14px}}
+</style>
+<body>
+<nav><strong>먀말레이드　·　v0.83.0</strong><a class="play" href="../?v=0.83.0">게임 시작</a></nav>
+<main>
+<header><h1>빗자루가 상자에 쿵!</h1>
+<p>창고에서 빗자루가 달려오면 상자를 등져 보세요. 빗자루가 방향을 정한 뒤에 살짝 비켜 주면 반격할 틈이 생겨요. 창고부터 항구까지 일반 스테이지 12곳에서 지형을 이용해 싸울 수 있어요.</p></header>
+<section><b class="kicker">1-1　벌 청소</b><h2>빗자루의 돌진을 유도해요</h2><p>먀말레이드를 놓친 빗자루가 짐에 부딪히면 <strong>0.6초간 기절</strong>해요. 부딪힌 순간부터 <strong>1.4초 동안 피해를 25% 더 받아요.</strong> 방 가장자리나 물가에서 멈추면 이 효과가 없어요.</p><div class="pair">
+<figure><a class="frame" href="v0830/combat.jpg" aria-label="1-1　벌 청소 상자 앞에 서서 빗자루가 겨누는 방향을 확인해요. 전체 그림 보기" style="aspect-ratio:821/461"><img alt="1-1　벌 청소 상자 앞에 서서 빗자루가 겨누는 방향을 확인해요." src="v0830/combat.jpg" width="1730" height="1953" style="width:210.71864%;transform:translate(-2.08092%,-8.65335%)"></a><figcaption>상자 앞에 서서 빗자루가 겨누는 방향을 확인해요.</figcaption></figure>
+<figure><a class="frame" href="v0830/combat.jpg" aria-label="1-1　벌 청소 위로 비킨 뒤 빗자루 머리 위에 별이 뜨면 공격해요. 전체 그림 보기" style="aspect-ratio:821/461"><img alt="1-1　벌 청소 위로 비킨 뒤 빗자루 머리 위에 별이 뜨면 공격해요." src="v0830/combat.jpg" width="1730" height="1953" style="width:210.71864%;transform:translate(-50.46243%,-8.65335%)"></a><figcaption>위로 비킨 뒤 빗자루 머리 위에 별이 뜨면 공격해요.</figcaption></figure>
+</div></section>
+<section><b class="kicker">2-2　속삭이는 서가</b><h2>램프가 돌아 나올 때를 노려요</h2><p>책상은 양쪽의 직선 공격을 막아요. 책상 뒤에 숨으면 램프가 쏠 자리를 찾아 움직여요. 상자 반대편에 숨은 적은 폭발 피해도 피할 수 있으니 마법을 쓸 위치를 미리 잡아 두세요.</p><div class="pair">
+<figure><a class="frame" href="v0830/combat.jpg" aria-label="2-2　속삭이는 서가 램프와 먀말레이드 사이에 책상을 두고 기다려요. 전체 그림 보기" style="aspect-ratio:821/461"><img alt="2-2　속삭이는 서가 램프와 먀말레이드 사이에 책상을 두고 기다려요." src="v0830/combat.jpg" width="1730" height="1953" style="width:210.71864%;transform:translate(-2.08092%,-38.91449%)"></a><figcaption>램프와 먀말레이드 사이에 책상을 두고 기다려요.</figcaption></figure>
+<figure><a class="frame" href="v0830/combat.jpg" aria-label="2-2　속삭이는 서가 램프가 다시 겨누면 옆으로 비켜서 반격해요. 전체 그림 보기" style="aspect-ratio:821/461"><img alt="2-2　속삭이는 서가 램프가 다시 겨누면 옆으로 비켜서 반격해요." src="v0830/combat.jpg" width="1730" height="1953" style="width:210.71864%;transform:translate(-50.46243%,-38.91449%)"></a><figcaption>램프가 다시 겨누면 옆으로 비켜서 반격해요.</figcaption></figure>
+</div></section>
+<section><b class="kicker">3-2　자로 잰 수로</b><h2>다리에서 물 건너편을 겨눠요</h2><p>수로나 연못 앞에서는 걸음과 돌진이 멈춰요. 직선으로 날아가는 탄은 물을 건널 수 있어요. 가까이 붙는 적이 돌아오는 동안 건너편부터 공략해 보세요.</p><div class="pair">
+<figure><a class="frame" href="v0830/combat.jpg" aria-label="3-2　자로 잰 수로 물뿌리개의 탄도 물 위를 지나와요. 다리 위에서는 옆으로 피할 자리를 남겨 두세요. 전체 그림 보기" style="aspect-ratio:821/461"><img alt="3-2　자로 잰 수로 물뿌리개의 탄도 물 위를 지나와요. 다리 위에서는 옆으로 피할 자리를 남겨 두세요." src="v0830/combat.jpg" width="1730" height="1953" style="width:210.71864%;transform:translate(-2.08092%,-69.17563%)"></a><figcaption>물뿌리개의 탄도 물 위를 지나와요. 다리 위에서는 옆으로 피할 자리를 남겨 두세요.</figcaption></figure>
+<figure><a class="frame" href="v0830/combat.jpg" aria-label="3-2　자로 잰 수로 휴대폰에서 지도를 누르면 전투가 잠시 멈춰요. 반대쪽 다리와 숨을 만한 화단을 찾아보세요. 전체 그림 보기" style="aspect-ratio:821/461"><img alt="3-2　자로 잰 수로 휴대폰에서 지도를 누르면 전투가 잠시 멈춰요. 반대쪽 다리와 숨을 만한 화단을 찾아보세요." src="v0830/combat.jpg" width="1730" height="1953" style="width:210.71864%;transform:translate(-50.46243%,-69.17563%)"></a><figcaption>휴대폰에서 지도를 누르면 전투가 잠시 멈춰요. 반대쪽 다리와 숨을 만한 화단을 찾아보세요.</figcaption></figure>
+</div></section>
+<section><b class="kicker">전투 지도</b><h2>첫 무리와 어디서 싸울까요?</h2>
+<p>초록색 <strong>1</strong>에서 적을 유인하거나 숨고 <strong>2</strong>로 굴러 보세요. 빨간 표시는 첫 무리에서 눈여겨볼 적이에요. 지도를 누르면 12개 방을 한 장으로 크게 볼 수 있어요.</p>
+<div role="group" class="choices" aria-label="지역 선택" hidden><button type="button" aria-pressed="false" aria-controls="zone1">창고</button>
+<button type="button" aria-pressed="false" aria-controls="zone2">도서관</button>
+<button type="button" aria-pressed="false" aria-controls="zone3">정원</button>
+<button type="button" aria-pressed="false" aria-controls="zone4">항구</button>
+</div>
+<div id="zone1" class="atlas">
+<figure><a class="frame" href="v0830/maps.jpg" aria-label="1-1　벌 청소 전체 그림 보기" style="aspect-ratio:370/555"><img alt="1-1　벌 청소" src="v0830/maps.jpg" width="1600" height="2163" style="width:432.43243%;transform:translate(-2.25000%,-5.45539%)"></a><figcaption><strong>1-1　벌 청소</strong>천 더미 앞에서 빗자루를 유인한 뒤 왼쪽으로 굴러요.</figcaption></figure>
+<figure><a class="frame" href="v0830/maps.jpg" aria-label="1-2　불 꺼진 통로 전체 그림 보기" style="aspect-ratio:370/555"><img alt="1-2　불 꺼진 통로" src="v0830/maps.jpg" width="1600" height="2163" style="width:432.43243%;transform:translate(-2.25000%,-35.87610%)"></a><figcaption><strong>1-2　불 꺼진 통로</strong>꺾인 짐더미 옆에서 분무기 탄을 막고 위로 나와요.</figcaption></figure>
+<figure><a class="frame" href="v0830/maps.jpg" aria-label="1-3　상자 미로 전체 그림 보기" style="aspect-ratio:370/555"><img alt="1-3　상자 미로" src="v0830/maps.jpg" width="1600" height="2163" style="width:432.43243%;transform:translate(-2.25000%,-66.29681%)"></a><figcaption><strong>1-3　상자 미로</strong>긴 짐더미 아래에서 조준을 피하고 오른쪽 위로 빠져요.</figcaption></figure>
+</div>
+<div id="zone2" class="atlas">
+<figure><a class="frame" href="v0830/maps.jpg" aria-label="2-1　도서관 전체 그림 보기" style="aspect-ratio:370/555"><img alt="2-1　도서관" src="v0830/maps.jpg" width="1600" height="2163" style="width:432.43243%;transform:translate(-26.37500%,-5.45539%)"></a><figcaption><strong>2-1　도서관</strong>책 더미 뒤에 숨어 건너편 램프의 공격을 막아요.</figcaption></figure>
+<figure><a class="frame" href="v0830/maps.jpg" aria-label="2-2　속삭이는 서가 전체 그림 보기" style="aspect-ratio:370/555"><img alt="2-2　속삭이는 서가" src="v0830/maps.jpg" width="1600" height="2163" style="width:432.43243%;transform:translate(-26.37500%,-35.87610%)"></a><figcaption><strong>2-2　속삭이는 서가</strong>책 수레 아래쪽으로 나와 공격한 뒤 가운데로 이동해요.</figcaption></figure>
+<figure><a class="frame" href="v0830/maps.jpg" aria-label="2-3　낙제생들의 아지트 전체 그림 보기" style="aspect-ratio:370/555"><img alt="2-3　낙제생들의 아지트" src="v0830/maps.jpg" width="1600" height="2163" style="width:432.43243%;transform:translate(-26.37500%,-66.29681%)"></a><figcaption><strong>2-3　낙제생들의 아지트</strong>깔개 가장자리의 책 뒤에서 오른쪽 위로 빠져요.</figcaption></figure>
+</div>
+<div id="zone3" class="atlas">
+<figure><a class="frame" href="v0830/maps.jpg" aria-label="3-1　금지된 정원 전체 그림 보기" style="aspect-ratio:370/555"><img alt="3-1　금지된 정원" src="v0830/maps.jpg" width="1600" height="2163" style="width:432.43243%;transform:translate(-50.50000%,-5.45539%)"></a><figcaption><strong>3-1　금지된 정원</strong>모종 수레로 돌진을 유도한 뒤 오른쪽 아래로 피해요.</figcaption></figure>
+<figure><a class="frame" href="v0830/maps.jpg" aria-label="3-2　자로 잰 수로 전체 그림 보기" style="aspect-ratio:370/555"><img alt="3-2　자로 잰 수로" src="v0830/maps.jpg" width="1600" height="2163" style="width:432.43243%;transform:translate(-50.50000%,-35.87610%)"></a><figcaption><strong>3-2　자로 잰 수로</strong>동쪽 다리에서 물뿌리개를 겨누고 아래로 움직여요.</figcaption></figure>
+<figure><a class="frame" href="v0830/maps.jpg" aria-label="3-3　반듯한 산책로 전체 그림 보기" style="aspect-ratio:370/555"><img alt="3-3　반듯한 산책로" src="v0830/maps.jpg" width="1600" height="2163" style="width:432.43243%;transform:translate(-50.50000%,-66.29681%)"></a><figcaption><strong>3-3　반듯한 산책로</strong>화단 왼쪽으로 나와 공격하고 연못을 따라 이동해요.</figcaption></figure>
+</div>
+<div id="zone4" class="atlas">
+<figure><a class="frame" href="v0830/maps.jpg" aria-label="4-1　절벽 길 전체 그림 보기" style="aspect-ratio:370/555"><img alt="4-1　절벽 길" src="v0830/maps.jpg" width="1600" height="2163" style="width:432.43243%;transform:translate(-74.62500%,-5.45539%)"></a><figcaption><strong>4-1　절벽 길</strong>나무통 쪽으로 게를 불러들인 뒤 아래로 굴러요.</figcaption></figure>
+<figure><a class="frame" href="v0830/maps.jpg" aria-label="4-2　가라앉은 항구 전체 그림 보기" style="aspect-ratio:370/555"><img alt="4-2　가라앉은 항구" src="v0830/maps.jpg" width="1600" height="2163" style="width:432.43243%;transform:translate(-74.62500%,-35.87610%)"></a><figcaption><strong>4-2　가라앉은 항구</strong>화물 뒤에서 연사를 넘기고 오른쪽 위로 나가요.</figcaption></figure>
+<figure><a class="frame" href="v0830/maps.jpg" aria-label="4-3　등대 아래 전체 그림 보기" style="aspect-ratio:370/555"><img alt="4-3　등대 아래" src="v0830/maps.jpg" width="1600" height="2163" style="width:432.43243%;transform:translate(-74.62500%,-66.29681%)"></a><figcaption><strong>4-3　등대 아래</strong>노점 옆 생선 상자 아래로 나와 슬라임을 견제해요.</figcaption></figure>
+</div>
+</section>
+<footer><p>동작이 잘 보이도록 게임의 터치 모드에서 적과 먀말레이드의 위치를 지정하고 다른 적을 숨겨 촬영했어요. 지도 표시는 추천 경로예요. 실제 전투에서는 적의 움직임에 따라 피할 방향이 달라져요.</p>
+<p>이전 버전이 보이면 게임을 연 창을 모두 닫고 인터넷에 연결한 뒤 다시 열어 주세요. 진행 기록을 유지하려면 브라우저의 사이트 데이터를 그대로 두세요.</p>
+<a class="play" href="../?v=0.83.0">직접 해 보기</a></footer>
+</main>
+<script>
+const tabs = document.querySelectorAll('.choices button');
+function choose(tab) {
+ for (const item of tabs) {
+  item.setAttribute('aria-pressed', String(item === tab));
+  document.getElementById(item.getAttribute('aria-controls')).hidden = item !== tab;
+ }
+}
+for (const item of tabs) item.addEventListener('click', () => choose(item));
+choose(tabs[0]);
+document.querySelector('.choices').hidden = false;
+</script></body></html>

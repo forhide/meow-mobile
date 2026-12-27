@@ -1,20 +1,23 @@
 {
-  "version": "0.82.0",
+  "version": "0.83.0",
   "main_pack": {
-    "version": "0.82.0",
-    "main_pack": "game-v0.82.0.pck",
-    "bytes": 75755984,
-    "sha256": "efccee408c76de299263f89fb7bdb30f322bb365abcc9277047714369061c65c",
+    "version": "0.83.0",
+    "main_pack": "game-v0.83.0.pck",
+    "bytes": 75772336,
+    "sha256": "16ff715120e7a01c731acdbfa46a8a6c8b68a6ac86be9f4ed5de919a28b940b7",
     "pack_bytes_changed": false,
     "user_directory_changed": false,
     "removed_editor_sidecars": 0
   },
   "tests": {
     "suites": 84,
-    "checks": 7439,
+    "checks": 7654,
     "failures": 0,
     "real_android_hardware_tested": false,
     "windows_macos_runtime_tested": false,
+    "web_stages": 12,
+    "solid_cover": 50,
+    "water_crossing_shots": true,
     "linux_headless_boot": true,
     "legacy_save_reloaded": true,
     "mobile_browser_emulation": true
@@ -69,10 +72,10 @@
       "git_blob": "6b4c4d781d4a53af14f1ac481974fb9f9ae5a888"
     },
     {
-      "file": "game-v0.82.0.pck",
-      "bytes": 75755984,
-      "sha256": "efccee408c76de299263f89fb7bdb30f322bb365abcc9277047714369061c65c",
-      "git_blob": "deb83c1e77bacefca1b5a894a7634b09a81c2793"
+      "file": "game-v0.83.0.pck",
+      "bytes": 75772336,
+      "sha256": "16ff715120e7a01c731acdbfa46a8a6c8b68a6ac86be9f4ed5de919a28b940b7",
+      "git_blob": "2afd8697434f3ce03560233c7c3f2ee524bee693"
     },
     {
       "file": "hd/v0.74/1-1_0_0.webp",
@@ -7025,8 +7028,8 @@
     {
       "file": "index.html",
       "bytes": 8828,
-      "sha256": "19b23476319b00e829e2f02d3619df2cecef84301fa06eb9d8d081be4650874d",
-      "git_blob": "0bf237f84e6e6383313895190db18e5782beea34"
+      "sha256": "b6064b9407814e38cf6bb78de8c4fd42086b8ad0a59bcef55f7ac72ff86c8881",
+      "git_blob": "de3ceb538dacc389bf893be35ecd11c924fb10c6"
     },
     {
       "file": "index.icon.png",
@@ -7060,9 +7063,9 @@
     },
     {
       "file": "index.service.worker.js",
-      "bytes": 5837,
-      "sha256": "c61d5054e5d2d2584389f6ad222f8ad3b9e65610466a5f0958b582b4bd376d70",
-      "git_blob": "ef2c1b4f60762b44ef748eeb9b8c389ed084832b"
+      "bytes": 5836,
+      "sha256": "ca1bcefeaccc4fa44639e429eadae638eb38145c6764f2c52f2b37b70e94fbb4",
+      "git_blob": "ca634068dcad529ffe5816c50bc24e8bc67a1b2b"
     },
     {
       "file": "index.wasm",
@@ -7073,8 +7076,8 @@
     {
       "file": "main-pack.json",
       "bytes": 260,
-      "sha256": "5fd55f1bac6e4a86254069728a8547661256ea00b63a3f0a5ef52738bfa78150",
-      "git_blob": "4030b32479889d8330a26a97e778cd775042b136"
+      "sha256": "688752c38d5b571c0a920b48147e5e5505875a1d3faa3845320a1071d49bad9b",
+      "git_blob": "d1fa5bda828852786058de1797ba01cb1740429c"
     },
     {
       "file": "music/boss.ogg",
@@ -7157,12 +7160,12 @@
     {
       "file": "streamed-assets.json",
       "bytes": 4442,
-      "sha256": "81610465ddab14bc65a76a382cb82861c2ebaaf253bf50e721e2d51e1986db80",
-      "git_blob": "998367e54c46be885ec1841e7cea586fc6ecc5ea"
+      "sha256": "bb06263a3d3a50040a3462b850ece62ec0eb2ff89fb6a3845df1b0bcea0838c3",
+      "git_blob": "a0b7127d9544d401a923bd94b8523ac16eb90ce6"
     }
   ],
-  "runtime_source_commit": "ee96aa9da398b9da1532ed7fbad56086219bc50a",
-  "review_source_commit": "63c1d8426b2af8d3c9986c8efba115f7545244f2",
+  "runtime_source_commit": "9b50e7abb429ef7dd400a701f37140c22f8754c5",
+  "review_source_commit": "18286ed06796a387f680b34e56adc5bae2c9e877",
   "profile_schema": 3,
   "normal_user_directory_unchanged": true,
   "review_saves_stay_separate": true,

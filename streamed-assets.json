@@ -118,8 +118,8 @@
     }
   },
   "startup_maps": {
-    "before_bytes": 84118640,
-    "after_bytes": 75755984,
+    "before_bytes": 84134992,
+    "after_bytes": 75772336,
     "original_webp_bytes_preserved": true,
     "raw_maps": [
       "res://art/maps/substages/1-1.webp",
@@ -134,7 +134,7 @@
     "required_for_play": false,
     "directory": "hd/v0.74"
   },
-  "art_source_bytes": 124022332,
+  "art_source_bytes": 124022572,
   "art_bundle_bytes": 113465596,
   "music_source_bytes": 27739554
 }
