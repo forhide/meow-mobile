@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#204e43">
+<title>한 바퀴 돌아서, 반격! · 먀말레이드 v0.82.0</title>
+<style>
+*{box-sizing:border-box}
+:root{--green:#204e43;--sub:#68553d;--sep:#d7c6a9}
+body{margin:0;background:#f8f0e0;color:#36291e;font:16px/1.7 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main,nav{max-width:1024px;margin:auto;padding:0 clamp(16px,4vw,44px)}
+nav,.choices{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav{justify-content:space-between;padding-block:20px;color:var(--green);font-size:14px}
+a{color:var(--green);text-underline-offset:.2em}
+.play,button{display:inline-block;padding:10px 17px;font:bold 15px/1.5 system-ui;border:1px solid var(--sep);border-radius:30px;cursor:pointer;background:#fffaf0;color:var(--green);text-decoration:none}
+.play,button[aria-pressed=true]{color:#fff9e9;background:var(--green);border-color:var(--green)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #b05523;outline-offset:3px}
+header{padding:26px 0 10px;border-top:1px solid var(--sep)}
+h1,h2{font-family:Georgia,'Noto Serif KR',serif;letter-spacing:-.045em;line-height:1.28;color:var(--green);margin:8px 0 12px;text-wrap:balance}
+h1{font-size:clamp(30px,5.3vw,48px)}h2{font-size:clamp(24px,4vw,32px)}
+b.kicker{font-size:13px;letter-spacing:.09em;color:#984724}
+p{margin:0 0 18px;max-width:49em}
+figure{margin:12px 0 18px}
+img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #a68d65}
+figcaption,.sub{font-size:14px;color:var(--sub);margin:7px 0}
+section,footer{padding:28px 0;border-top:1px solid var(--sep);margin-top:20px}
+
+
+h1{font-size:clamp(34px,6.1vw,66px);letter-spacing:-.055em;line-height:1.15;margin:12px 0 20px}
+h2{letter-spacing:-.03em} header{padding:32px 0 10px}
+button:focus-visible,a:focus-visible{outline:3px solid #aa461d;outline-offset:3px}
+figure a{display:block}figure[hidden]{display:none}
+nav .play{white-space:nowrap}footer{margin-bottom:35px}
+@media(max-width:520px){button{padding:9px 12px;font-size:14px}nav{font-size:13px}section,footer{margin-top:10px;padding:22px 0}}
+h1{font-size:clamp(32px,5.4vw,56px);line-height:1.24}
+small{display:inline-block;color:#745033;font-weight:600}
+.choices{margin-top:16px} .choices button{min-width:104px}
+figure{margin:14px auto 0}footer p{max-width:45em}
+@media(max-width:500px){nav .play{padding:8px 13px}h1{max-width:9em}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.duo figure{margin:0} .duo img{aspect-ratio:8/5}
+@media(max-width:580px){.duo{grid-template-columns:1fr}}
+.choice{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.choice button{font-size:14px;padding:8px 14px}.pair{margin-bottom:24px}
+.pair img{aspect-ratio:1266/585;object-fit:contain}[hidden]{display:none!important}
+</style>
+<link rel="icon" href="../index.icon.png">
+<nav><strong>먀말레이드　/　v0.82.0</strong><a class="play" href="../?v=0.82.0">본편 플레이 ↗</a></nav>
+<main><header><b class="kicker">원정 소식　·　2026. 12. 27</b>
+<h1>한 바퀴 돌아서, 반격!</h1>
+<p>모퉁이에서 적과 마주쳤을 때 어디로 피하면 좋을까요? 창고부터 항구까지 일반 전투 맵 11곳에 구를 자리를 넓히고, 적이 탄을 쏘기 전에 보여 주는 화살표도 짧게 줄였어요.</p></header>
+<section><b class="kicker">3-3　반듯한 산책로</b><h2>연못을 왼쪽으로 돌까, 오른쪽으로 돌까?</h2>
+<p>정원에는 연못을 끼고 돌아갈 수 있는 두 갈래 길을 냈어요. 도서관에서는 열람석 사이를, 항구에서는 돌담과 좌판 옆을 넓혔어요. 캐릭터가 밟을 수 있는 경계도 각 배경에 맞춰 다시 잡았어요.</p>
+<figure><a href="v0820/garden-map.png"><img src="v0820/garden-map.png" alt="연못 양옆으로 난 길을 볼 수 있는 3-3 정원 지도"></a><figcaption>휴대폰에서는 화면 위에 있는 스테이지 이름이나 지도를 누르면 전투가 멈춰요. 길을 살펴보고 이어서 플레이하세요.</figcaption></figure>
+<p>휴대폰에서 일반 전투 맵 11곳은 위쪽 길이 더 잘 보이도록 시야를 조금 넓혔어요. 1-1, 상점과 보스방은 이전 배율을 유지해요.</p></section>
+<section><b class="kicker">전투　·　원거리 공격</b><h2>짧은 화살표 하나를 살펴보세요</h2>
+<p>부채꼴로 여러 발을 쏠 때는 화살표가 조금 더 두꺼워져요. 탄이 날아오면 표시가 사라져요. 돌진이나 장판처럼 범위 전체가 위험한 공격은 긴 띠나 바닥 표시로 알려 줘요.</p>
+<p class="sub">각 장면은 맵을 바꾼 뒤 같은 경로에서 찍었어요. 버튼으로 예고를 비교하거나 그림을 눌러 크게 볼 수 있어요.</p>
+<article class="pair"><h3>2-3　독서등</h3><div class="choice" role="group" aria-label="2-3　독서등 공격 비교"><button type="button" aria-pressed="false" aria-controls="image-2-3-2-0">기존 예고</button><button type="button" aria-pressed="true" aria-controls="image-2-3-2-1">새 예고</button><button type="button" aria-pressed="false" aria-controls="image-2-3-2-2">발사 뒤</button></div><figure id="image-2-3-2-0" hidden><a href="v0820/2-3-2-0.png"><img src="v0820/2-3-2-0.png" width="1266" height="585" alt="2-3　독서등 · 기존 예고"></a><figcaption>탄 세 발이 날아갈 길을 모두 표시했어요.</figcaption></figure><figure id="image-2-3-2-1"><a href="v0820/2-3-2-1.png"><img src="v0820/2-3-2-1.png" width="1266" height="585" alt="2-3　독서등 · 새 예고"></a><figcaption>적 앞의 짧은 화살표가 발사 방향을 알려 줘요.</figcaption></figure><figure id="image-2-3-2-2" hidden><a href="v0820/2-3-2-2.png"><img src="v0820/2-3-2-2.png" width="1266" height="585" alt="2-3　독서등 · 발사 뒤"></a><figcaption>실제 탄은 그대로 세 발이에요. 긴 띠는 다른 적이 돌진할 자리예요.</figcaption></figure></article>
+<article class="pair"><h3>3-2　물뿌리개</h3><div class="choice" role="group" aria-label="3-2　물뿌리개 공격 비교"><button type="button" aria-pressed="false" aria-controls="image-3-2-1-0">기존 예고</button><button type="button" aria-pressed="true" aria-controls="image-3-2-1-1">새 예고</button><button type="button" aria-pressed="false" aria-controls="image-3-2-1-2">발사 뒤</button></div><figure id="image-3-2-1-0" hidden><a href="v0820/3-2-1-0.png"><img src="v0820/3-2-1-0.png" width="1266" height="585" alt="3-2　물뿌리개 · 기존 예고"></a><figcaption>탄 세 발이 날아갈 길을 모두 표시했어요.</figcaption></figure><figure id="image-3-2-1-1"><a href="v0820/3-2-1-1.png"><img src="v0820/3-2-1-1.png" width="1266" height="585" alt="3-2　물뿌리개 · 새 예고"></a><figcaption>적 앞의 짧은 화살표가 발사 방향을 알려 줘요.</figcaption></figure><figure id="image-3-2-1-2" hidden><a href="v0820/3-2-1-2.png"><img src="v0820/3-2-1-2.png" width="1266" height="585" alt="3-2　물뿌리개 · 발사 뒤"></a><figcaption>실제 탄은 그대로 세 발이에요. 긴 띠는 다른 적이 돌진할 자리예요.</figcaption></figure></article>
+<article class="pair"><h3>4-3　거품 슬라임</h3><div class="choice" role="group" aria-label="4-3　거품 슬라임 공격 비교"><button type="button" aria-pressed="false" aria-controls="image-4-3-2-0">기존 예고</button><button type="button" aria-pressed="true" aria-controls="image-4-3-2-1">새 예고</button><button type="button" aria-pressed="false" aria-controls="image-4-3-2-2">발사 뒤</button></div><figure id="image-4-3-2-0" hidden><a href="v0820/4-3-2-0.png"><img src="v0820/4-3-2-0.png" width="1266" height="585" alt="4-3　거품 슬라임 · 기존 예고"></a><figcaption>탄 세 발이 날아갈 길을 모두 표시했어요.</figcaption></figure><figure id="image-4-3-2-1"><a href="v0820/4-3-2-1.png"><img src="v0820/4-3-2-1.png" width="1266" height="585" alt="4-3　거품 슬라임 · 새 예고"></a><figcaption>바짝 붙으면 적 발밑에 화살표가 보여요.</figcaption></figure><figure id="image-4-3-2-2" hidden><a href="v0820/4-3-2-2.png"><img src="v0820/4-3-2-2.png" width="1266" height="585" alt="4-3　거품 슬라임 · 발사 뒤"></a><figcaption>실제 탄은 그대로 세 발이에요. 긴 띠는 다른 적이 돌진할 자리예요.</figcaption></figure></article>
+</section><footer><h2>기존 기록으로 계속하기</h2><p>기존 게임 창을 모두 닫고 인터넷에 연결한 상태에서 다시 열어 주세요. 타이틀의 버전이 v0.82.0이면 업데이트된 거예요. 저장한 진행 상황을 유지하려면 브라우저의 사이트 데이터를 지우지 마세요.</p>
+<a class="play" href="../?v=0.82.0">먀말레이드 플레이 ↗</a></footer></main>
+<script>
+for (const group of document.querySelectorAll('.pair')) {
+ const buttons = [...group.querySelectorAll('button')]
+ for (const button of buttons) button.addEventListener('click', () => {
+   for (const b of buttons) {
+     b.setAttribute('aria-pressed',String(button===b))
+     document.getElementById(b.getAttribute('aria-controls')).hidden=button!==b
+   }
+ })
+}
+</script></html>

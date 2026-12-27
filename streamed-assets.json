@@ -8,27 +8,27 @@
       "payloads": 58
     },
     "storeroom": {
-      "file": "art-v0.78-storeroom.pck",
+      "file": "art-storeroom-courts.pck",
       "bytes": 5375728,
       "sha256": "d69723eeda77e09e154a027f78d4748de37702210320c1ab071f7f028eaf6301",
       "payloads": 12
     },
     "library": {
-      "file": "art-v0.79-library.pck",
-      "bytes": 22224696,
-      "sha256": "8d62ce2c27f9ca478b5ea05c14e95b7c5978c3a65dc717b97fbd9034ba418f28",
+      "file": "art-library-courts.pck",
+      "bytes": 20263960,
+      "sha256": "4576db89e1f73d4f7622bc2b733665551ed316361a3c450a7cd362fd985063d5",
       "payloads": 42
     },
     "garden": {
-      "file": "art-v0.79-garden.pck",
-      "bytes": 22795624,
-      "sha256": "28af012f857173d450a564b5de8e59581f07f59a34c024621168eeda10b26065",
+      "file": "art-garden-terraces.pck",
+      "bytes": 21079656,
+      "sha256": "9b04141a73f9a715558822ccbe8b3d7c6aed6dd76e6bc36e0ce2ded8caae6985",
       "payloads": 32
     },
     "harbour": {
-      "file": "art-v0.79-harbour.pck",
-      "bytes": 37149588,
-      "sha256": "360ec094e2816ca4e5559286fdfb2ee459d8b6b34e2e594df1c3ae49763b58d0",
+      "file": "art-harbour-courts.pck",
+      "bytes": 35797956,
+      "sha256": "92a58e0c482f65548227a9dc0375ed4cdbd54230daa13cc69415cb6a78759620",
       "payloads": 56
     },
     "tower": {
@@ -118,8 +118,8 @@
     }
   },
   "startup_maps": {
-    "before_bytes": 85136416,
-    "after_bytes": 76218304,
+    "before_bytes": 84118640,
+    "after_bytes": 75755984,
     "original_webp_bytes_preserved": true,
     "raw_maps": [
       "res://art/maps/substages/1-1.webp",
@@ -130,11 +130,11 @@
   "hd_tiles": {
     "maps": 12,
     "files": 1152,
-    "bytes": 36230804,
+    "bytes": 31152220,
     "required_for_play": false,
     "directory": "hd/v0.74"
   },
-  "art_source_bytes": 130040748,
-  "art_bundle_bytes": 118493932,
+  "art_source_bytes": 124022332,
+  "art_bundle_bytes": 113465596,
   "music_source_bytes": 27739554
 }
