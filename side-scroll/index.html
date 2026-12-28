@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#17152c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>먀말레이드 · 한밤의 대청소</title>
+<link rel="icon" href="art/icon.png">
+<link rel="preload" as="image" href="art/cover.webp">
+<link rel="preload" as="font" type="font/woff" href="art/jua.woff" crossorigin>
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<main id="app">
+ <canvas id="scene" aria-label="먀말레이드의 창고 모험"></canvas>
+ <section id="title">
+  <div id="dust"></div>
+  <div id="intro">
+   <img src="art/logo.webp" alt="Meowgnificent the wizard cat" draggable="false">
+   <h1><span>✦</span>한밤의 대청소<span>✦</span></h1>
+   <div id="startMenu">
+    <button id="continue" class="gold" hidden>이어서 하기</button>
+    <button id="start" class="gold" disabled>마법을 깨우는 중…</button>
+    <div class="other"><button id="iron" class="quiet" disabled>한 목숨 도전</button><button id="guide" class="quiet">놀이 방법</button></div>
+   </div>
+   <div id="best"></div>
+  </div>
+  <div class="version">횡스크롤 체험판　·　01</div>
+ </section>
+ <section id="hud" hidden>
+  <div class="stats"><div id="face"></div>
+   <div class="bar life"><i></i><span id="hp"></span></div>
+   <div class="bar mana"><i></i><span id="mp"></span></div>
+  </div>
+  <div id="inventory"></div>
+  <div id="objective"><div id="zone"></div><div id="count"></div></div>
+  <div id="treasure"><span>✦</span><b id="stars"></b></div>
+  <div id="boss" hidden><span></span><div class="bar"><i></i></div></div>
+  <div id="chain"></div>
+  <div id="hint"></div>
+  <div class="desktop" id="keyhint"><kbd>A</kbd><kbd>D</kbd> 이동　<kbd>Space</kbd> 점프　<kbd>Shift</kbd> 구르기　<kbd>J</kbd> 주문　<kbd>Q</kbd> 별마법</div>
+  <div class="touch" id="pads">
+   <button data-key="left" aria-label="왼쪽">◀</button><button data-key="right" aria-label="오른쪽">▶</button>
+   <button data-key="jump" aria-label="점프">↑</button>
+   <button data-key="roll" aria-label="구르기"></button>
+   <button data-key="fire" aria-label="마법"></button>
+   <button data-key="special" aria-label="별마법"></button>
+  </div>
+ </section>
+ <aside>
+  <button id="sound" aria-label="소리" class="round"></button>
+  <button id="screen" aria-label="전체 화면" class="round"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+  <button id="pause" class="round" aria-label="잠시 멈춤" hidden><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg></button>
+ </aside>
+ <section id="veil" hidden><div id="modal" role="dialog" aria-modal="true" aria-labelledby="heading"></div></section>
+ <noscript>이 게임은 자바스크립트가 필요해요.</noscript>
+</main>
+<script src="game.js" defer></script>
+</body></html>
